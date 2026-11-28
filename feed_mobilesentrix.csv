@@ -7,9 +7,9 @@ MS-107282228240;100;402.9;Display Samsung Galaxy A56 5G Original Service Pack, f
 MS-107182127586;11;95.9;Baterie Samsung Galaxy A56 5G EB-BA566ABY
 MS-107083546414;100;116.9;Placa Mufa Incarcare Samsung Galaxy A56 5G, Premium
 MS-107282225459;32;94.9;Placa Mufa Incarcare Samsung Galaxy A56 5G, Compatibil Plus
-MS-107082546461;13;131.9;Camera Principala Spate Samsung Galaxy A56 5G (Wide), Premium
-MS-107182200043;6;92.9;Camera Frontala Selfie Samsung Galaxy A56 5G, Premium
-MS-107182921068;6;97.9;Camera Macro Spate Samsung Galaxy A56 5G / A36 5G, Premium
+MS-107082546461;12;131.9;Camera Principala Spate Samsung Galaxy A56 5G (Wide), Premium
+MS-107182200043;5;92.9;Camera Frontala Selfie Samsung Galaxy A56 5G, Premium
+MS-107182921068;5;97.9;Camera Macro Spate Samsung Galaxy A56 5G / A36 5G, Premium
 MS-107082112939;38;61.9;Difuzor Sonerie (Buzzer) Samsung Galaxy A56 5G, Premium
 MS-107182200478;23;49.9;Difuzor Casca Apel Samsung Galaxy A56 5G cu Capac Antena
 MS-107083546413;7;45.0;Cablu Flex Senzor Amprenta Samsung Galaxy A56 5G, Premium
@@ -178,7 +178,7 @@ MS-107082020947;5;45.0;Senzor Amprenta cu Cablu Flex Samsung Galaxy A20, Deep Bl
 MS-107082020949;1;45.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A20, Roșu
 MS-107082019901;7;343.9;Display Samsung Galaxy A50 cu Rama, Original Recondiționat
 MS-107082019902;10;320.9;Display Samsung Galaxy A50 / A30 fara Rama, Original Recondiționat
-MS-107082019903;1;415.9;Display Samsung Galaxy A50 cu Rama, Original Service Pack
+MS-107082019903;0;415.9;Display Samsung Galaxy A50 cu Rama, Original Service Pack
 MS-107082015004;0;716.9;Display Samsung Galaxy A70 cu Rama, Original Service Pack
 MS-107082015007;6;521.9;Display Samsung Galaxy A80 cu Rama, Original Service Pack, Negru
 MS-107082020801;3;478.9;Display Samsung Galaxy A80 cu Rama, Original Recondiționat, Angel Gold
@@ -231,7 +231,7 @@ MS-107082071422;10;103.9;Baterie Samsung Galaxy A20e / A10e EB-BA202ABU
 MS-107082020956;13;132.9;Display Samsung Galaxy A10e / A20e fara Rama, OLED Plus
 MS-107082010561;4;47.9;Rama Mijloc Carcasa Samsung Galaxy A20e
 MS-107082019945;2;63.9;Rama Display (LCD Frame) Samsung Galaxy A50
-MS-107082020957;9;129.9;Display Samsung Galaxy A20e cu Rama, OLED Plus
+MS-107082020957;8;129.9;Display Samsung Galaxy A20e cu Rama, OLED Plus
 MS-107082020960;2;45.0;Suport Sertar Single SIM Samsung Galaxy A10e, Negru
 MS-107082074201;4;607.9;Display Samsung Galaxy A90 5G cu Rama, Original Service Pack
 MS-107082074001;0;522.9;Display Samsung Galaxy A71 4G cu Rama, Original Service Pack
@@ -279,7 +279,7 @@ MS-107082101125;1;45.0;Suport Sertar Dual SIM Samsung Galaxy A11, Alb
 MS-107082101127;1;45.0;Suport Sertar Single SIM Samsung Galaxy A11, Albastru
 MS-107082074003;21;467.9;Display Samsung Galaxy A71 4G cu Rama, Original Recondiționat
 MS-107082020962;6;343.9;Display Samsung Galaxy A21s cu Rama, Original Service Pack, Negru
-MS-107082002401;29;340.9;Display Samsung Galaxy A30S cu Rama, Original Recondiționat
+MS-107082002401;28;340.9;Display Samsung Galaxy A30S cu Rama, Original Recondiționat
 MS-107082015011;61;298.9;Display Samsung Galaxy A40 4G cu Rama, Original Recondiționat
 MS-107082020006;17;113.9;Display Samsung Galaxy A10 fara Rama, OLED Plus
 MS-107082066603;0;234.9;Display Samsung Galaxy A70 fara Rama, LCD Incell
@@ -313,7 +313,7 @@ MS-107082071046;5;46.9;Placa Mufa Incarcare Samsung Galaxy A10s, Compatibil Plus
 MS-107082002435;1;45.0;Geam Camera Spate Samsung Galaxy A30S cu Rama, Albastru
 MS-107082002434;3;45.0;Geam Camera Spate Samsung Galaxy A30S cu Rama, Negru
 MS-107082071047;3;45.0;Geam Camera Spate Samsung Galaxy A10s
-MS-107083029301;98;144.9;Display Samsung Galaxy A21s cu Rama, Original Recondiționat
+MS-107083029301;97;144.9;Display Samsung Galaxy A21s cu Rama, Original Recondiționat
 MS-107082020007;8;124.9;Display Samsung Galaxy A10 cu Rama, OLED Plus
 MS-107082020904;6;122.9;Display Samsung Galaxy A20 cu Rama, LCD Incell
 MS-107082002402;12;122.9;Display Samsung Galaxy A30S cu Rama, LCD Incell
@@ -473,7 +473,7 @@ MS-107082087308;11;519.9;Display Samsung Galaxy A72 4G cu Rama, Original Service
 MS-107082087305;7;451.9;Display Samsung Galaxy A72 4G cu Rama, Original Service Pack, Violet
 MS-107082087307;3;517.9;Display Samsung Galaxy A72 4G cu Rama, Original Service Pack, Alb
 MS-107082086406;100;271.9;Display Samsung Galaxy A12 4G cu Rama, Original Service Pack
-MS-107082084120;4;94.9;Placa Mufa Incarcare Samsung Galaxy A02 cu Mufa Jack, Premium
+MS-107082084120;3;94.9;Placa Mufa Incarcare Samsung Galaxy A02 cu Mufa Jack, Premium
 MS-107082088201;4;374.9;Display Samsung Galaxy A32 4G fara Rama, Original Recondiționat
 MS-107082087106;32;452.9;Display Samsung Galaxy A52 4G / A52 5G / A52S 5G cu Rama, Original Service Pack, Violet
 MS-107082087105;28;421.9;Display Samsung Galaxy A52 4G / A52 5G / A52S 5G cu Rama, Original Service Pack, Albastru
@@ -596,7 +596,7 @@ MS-107082002480;5;45.0;Cablu Antena Coaxial Samsung Galaxy A31 4G / A21s
 MS-107082002476;2;45.0;Suport Sertar Dual SIM Samsung Galaxy A31 4G, Albastru
 MS-107082074138;7;45.9;Placa Mufa Incarcare Samsung Galaxy A20s, Compatibil Plus
 MS-107082074137;2;61.9;Placa Mufa Incarcare Samsung Galaxy A41 4G, Premium
-MS-107082102102;22;139.9;Display Samsung Galaxy A22 5G cu Rama, Original Recondiționat
+MS-107082102102;21;139.9;Display Samsung Galaxy A22 5G cu Rama, Original Recondiționat
 MS-107082022951;4;45.0;Senzor Amprenta cu Cablu Flex Samsung Galaxy A51 5G UW / A31 4G
 MS-107082087127;100;45.0;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy A52 4G / A52 5G / A52S 5G
 MS-107082088226;24;90.9;Placa Mufa Incarcare Samsung Galaxy A32 4G, Premium
@@ -851,7 +851,7 @@ MS-107082102153;1;45.0;Geam Camera Spate Samsung Galaxy A22 4G cu Rama, Mentă
 MS-107082102155;5;45.0;Geam Camera Spate Samsung Galaxy A22 4G cu Rama, Alb
 MS-107082102154;1;45.0;Geam Camera Spate Samsung Galaxy A22 4G cu Rama, Violet
 MS-107082014599;5;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy A10s
-MS-107082103921;55;120.9;Display Samsung Galaxy A12 4G fara Rama, Original Recondiționat
+MS-107082103921;54;120.9;Display Samsung Galaxy A12 4G fara Rama, Original Recondiționat
 MS-107082101321;3;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy A32 5G / A13 5G / A13 4G
 MS-107085003701;25;123.9;Display Samsung Galaxy A13 5G fara Rama, Original Recondiționat
 MS-107085003702;15;134.9;Display Samsung Galaxy A13 5G cu Rama, Original Recondiționat
@@ -1133,7 +1133,7 @@ MS-107082129721;18;63.9;Placa Mufa Incarcare Samsung Galaxy A04S Core cu Mufa Ja
 MS-107082125522;2;45.0;Difuzor Sonerie (Buzzer) Samsung Galaxy A73 5G
 MS-107082129820;16;65.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 5G UW, Negru
 MS-107082122603;8;221.9;Display Samsung Galaxy A04S Core cu Rama, Original Service Pack, Negru
-MS-107082133201;13;123.9;Display Samsung Galaxy A04 fara Rama, Original Recondiționat
+MS-107082133201;12;123.9;Display Samsung Galaxy A04 fara Rama, Original Recondiționat
 MS-107082133202;3;136.9;Display Samsung Galaxy A04 cu Rama, Original Recondiționat
 MS-107082129701;12;123.9;Display Samsung Galaxy A04S Core fara Rama, Original Recondiționat
 MS-107082129702;57;136.9;Display Samsung Galaxy A04S Core cu Rama, Original Recondiționat
@@ -1331,7 +1331,7 @@ MS-107085003753;40;58.9;Capac Spate Samsung Galaxy A13 5G, Compatibil Plus, Negr
 MS-107082129837;5;90.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 4G, Dark Red
 MS-107082129834;34;60.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 4G, Negru
 MS-107082129836;7;60.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 4G, Argintiu
-MS-107082129838;34;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy A14 4G
+MS-107082129838;33;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy A14 4G
 MS-107082129832;13;58.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 5G UW, Negru
 MS-107082129833;9;58.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 5G UW, Verde Deschis
 MS-107082129835;6;60.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A14 4G, Verde Deschis
@@ -1342,7 +1342,7 @@ MS-107082051170;3;95.9;Capac Spate Samsung Galaxy A11 cu Geam Camera, Original S
 MS-107082051156;10;92.9;Capac Spate Samsung Galaxy A71 5G UW cu Geam Camera, Original Service Pack, Prism Cube Black
 MS-107082051171;22;150.9;Capac Spate Samsung Galaxy A52 5G cu Geam Camera, Original Service Pack, Negru
 MS-107082059090;12;111.9;Baterie Samsung Galaxy A23 4G / A73 5G / A23 5G EB-BM526ABY
-MS-107082059028;75;256.9;Display Samsung Galaxy A23 5G cu Rama, Original Service Pack
+MS-107082059028;74;256.9;Display Samsung Galaxy A23 5G cu Rama, Original Service Pack
 MS-107082087358;3;45.0;Cablu Antena Coaxial Samsung Galaxy A72 4G
 MS-107082139701;16;143.9;Display Samsung Galaxy A14 5G UW cu Rama, Original Recondiționat
 MS-107082051206;6;152.9;Capac Spate Samsung Galaxy A70, Original Service Pack, Negru
@@ -1480,7 +1480,7 @@ MS-107082454519;19;156.9;Baterie Samsung Galaxy A20e EB-BA202ABU, Original Servi
 MS-107082454521;4;188.9;Baterie Samsung Galaxy A90 5G EB-BA908ABY, Original Service Pack
 MS-107082454522;100;168.9;Baterie Samsung Galaxy A20 / A30 / A30S și altele EB-BA505ABU, Original Service Pack
 MS-107082454524;100;160.9;Baterie Samsung Galaxy A51 4G EB-BA515ABY, Original Service Pack
-MS-107082131501;16;125.9;Display Samsung Galaxy A05 4G cu Rama, Original Recondiționat
+MS-107082131501;15;125.9;Display Samsung Galaxy A05 4G cu Rama, Original Recondiționat
 MS-107082131502;34;113.9;Display Samsung Galaxy A05 4G fara Rama, Original Recondiționat
 MS-107082131401;66;132.9;Display Samsung Galaxy A05S cu Rama, Original Recondiționat
 MS-107082131402;46;121.9;Display Samsung Galaxy A05S fara Rama, Original Recondiționat
@@ -1779,7 +1779,7 @@ MS-107082129886;1;47.9;Placa Mufa Incarcare Samsung Galaxy A24 4G cu Mufa Jack, 
 MS-107082129912;5;46.9;Camera Spate Ultra Wide Samsung Galaxy A11
 MS-107082129911;1;45.0;Camera Spate Depth Samsung Galaxy A11
 MS-107082129880;10;46.9;Placa Mufa Incarcare Samsung Galaxy A05 4G cu Mufa Jack, Compatibil Plus
-MS-107082129881;58;47.9;Placa Mufa Incarcare Samsung Galaxy A05S cu Mufa Jack, Compatibil Plus
+MS-107082129881;57;47.9;Placa Mufa Incarcare Samsung Galaxy A05S cu Mufa Jack, Compatibil Plus
 MS-107082129882;19;46.9;Placa Mufa Incarcare Samsung Galaxy A14 4G, Compatibil Plus
 MS-107082129883;16;47.9;Placa Mufa Incarcare Samsung Galaxy A14 4G, Compatibil Plus - Versiune SUA (US)
 MS-107082129885;35;46.9;Placa Mufa Incarcare Samsung Galaxy A14 5G UW cu Mufa Jack, Compatibil Plus
@@ -1804,7 +1804,7 @@ MS-107182192447;12;90.9;Placa Mufa Incarcare Samsung Galaxy A15 4G / A15 5G cu M
 MS-107182192433;21;95.9;Placa Mufa Incarcare Samsung Galaxy A06 4G cu Mufa Jack, Premium
 MS-107082112966;8;64.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A23 5G, Alb
 MS-107082059135;4;45.0;Geam Camera Spate Samsung Galaxy A03S
-MS-107082171197;30;45.0;Difuzor Casca Apel Samsung Galaxy A35 5G / A55 5G
+MS-107082171197;29;45.0;Difuzor Casca Apel Samsung Galaxy A35 5G / A55 5G
 MS-107082112968;12;64.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A23 5G, Albastru
 MS-107082112967;6;64.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A23 5G, Piersică
 MS-107082112965;33;65.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A23 5G, Negru
@@ -1937,7 +1937,7 @@ MS-107082546465;84;47.9;Placa Mufa Incarcare Samsung Galaxy A16 5G, Compatibil P
 MS-107082133579;3;110.9;Baterie Samsung Galaxy A03 / A03S HQ-50SD
 MS-107082546591;1;49.9;Rama Display (LCD Frame) Samsung Galaxy A16 5G - Versiune SUA (US)
 MS-107083546415;92;117.9;Placa Mufa Incarcare Samsung Galaxy A36 5G, Premium - Versiune SUA (US)
-MS-107083546416;20;99.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A26 5G, Premium, Negru
+MS-107083546416;19;99.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A26 5G, Premium, Negru
 MS-107082112940;18;57.9;Cablu Antena Coaxial Samsung Galaxy A56 5G (Placa de Baza - Mufa Incarcare), Premium
 MS-107082112942;100;120.9;Placa Mufa Incarcare Samsung Galaxy A26 5G, Premium
 MS-107082112943;11;97.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A26 5G, Premium, Alb
@@ -2010,7 +2010,7 @@ MS-107282227889;4;58.9;Rama Mijloc Carcasa Samsung Galaxy A25 5G, Galben
 MS-107282227890;3;58.9;Rama Mijloc Carcasa Samsung Galaxy A25 5G, Fantasy Blue
 MS-107282227891;3;58.9;Rama Mijloc Carcasa Samsung Galaxy A25 5G, Albastru
 MS-107282227892;5;98.9;Rama Mijloc Carcasa Samsung Galaxy A35 5G, Galben Lămâie
-MS-107282227906;19;247.9;Display Samsung Galaxy A15 4G / A15 5G cu Rama, OLED Plus
+MS-107282227906;18;247.9;Display Samsung Galaxy A15 4G / A15 5G cu Rama, OLED Plus
 MS-107282228026;0;57.9;Rama Display (LCD Frame) Samsung Galaxy A35 5G, Lila
 MS-107282228093;4;134.9;Rama Mijloc Carcasa Samsung Galaxy A56 5G, Gri Deschis
 MS-107282228090;4;138.9;Rama Mijloc Carcasa Samsung Galaxy A56 5G, Roz
@@ -2073,12 +2073,12 @@ MS-107182129005;2;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy A17 4G
 MS-107182129007;4;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy A17 4G / A17 5G, Albastru
 MS-107182129006;5;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy A17 4G / A17 5G, Gri
 MS-107182129008;19;45.0;Microfon Samsung Galaxy A17 5G, Premium
-MS-107182129009;24;116.9;Camera Spate Principala (Wide) Samsung Galaxy A17 4G / A17 5G / A26 5G, Premium
+MS-107182129009;23;116.9;Camera Spate Principala (Wide) Samsung Galaxy A17 4G / A17 5G / A26 5G, Premium
 MS-107182129010;6;47.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A17 5G, Premium, Negru
 MS-107182129012;5;45.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A17 5G, Premium, Albastru
 MS-107182129011;6;45.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy A17 5G, Premium, Gri
 MS-107182129087;23;133.9;Display Samsung Galaxy A16 5G cu Rama, LCD Incell - Versiune SUA (US)
-MS-107182129088;61;124.9;Display Samsung Galaxy A15 4G / A15 5G cu Rama, LCD Incell
+MS-107182129088;60;124.9;Display Samsung Galaxy A15 4G / A15 5G cu Rama, LCD Incell
 MS-107182129090;12;45.0;Suport Sertar Dual SIM Samsung Galaxy A17 4G, Gri
 MS-107182129272;25;48.9;Adeziv Capac Spate Samsung Galaxy A42 5G, Original Service Pack
 MS-107182199141;0;554.9;Display Samsung Galaxy A52S 5G cu Rama, Original Service Pack, Mentă
@@ -2263,7 +2263,7 @@ MS-107182228216;6;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy A37 5G
 MS-107182228215;36;118.9;Placa Mufa Incarcare Samsung Galaxy A37 5G, Premium
 MS-107182228459;4;267.9;Display Samsung Galaxy A17 5G cu Rama, OLED Plus
 MS-107182228460;39;131.9;Display Samsung Galaxy A23 5G cu Rama, OLED Plus
-MS-107182228462;73;124.9;Display Samsung Galaxy A13 4G / A13s 5G cu Rama, OLED Plus
+MS-107182228462;72;124.9;Display Samsung Galaxy A13 4G / A13s 5G cu Rama, OLED Plus
 MS-107182228463;91;128.9;Display Samsung Galaxy A12 4G cu Rama, OLED Plus
 MS-107182228464;13;123.9;Display Samsung Galaxy A05 4G cu Rama, OLED Plus
 MS-107182228465;23;124.9;Display Samsung Galaxy A06 4G cu Rama, OLED Plus
@@ -2300,7 +2300,7 @@ MS-107182921087;17;99.9;Capac Spate Samsung Galaxy A16 4G cu Geam Camera, Compat
 MS-107182921088;5;99.9;Capac Spate Samsung Galaxy A16 4G cu Geam Camera, Compatibil Plus, Gri
 MS-107182921089;11;95.9;Capac Spate Samsung Galaxy A16 4G cu Geam Camera, Compatibil Plus, Water Green
 MS-107182921090;6;95.9;Capac Spate Samsung Galaxy A17 5G cu Geam Camera, Compatibil Plus, Negru
-MS-107182921091;7;97.9;Capac Spate Samsung Galaxy A17 5G cu Geam Camera, Compatibil Plus, Albastru
+MS-107182921091;6;97.9;Capac Spate Samsung Galaxy A17 5G cu Geam Camera, Compatibil Plus, Albastru
 MS-107182921092;4;92.9;Capac Spate Samsung Galaxy A17 5G cu Geam Camera, Compatibil Plus, Gri
 MS-107182921093;12;91.9;Capac Spate Samsung Galaxy A24 4G cu Geam Camera, Compatibil Plus, Negru
 MS-107182921094;10;92.9;Capac Spate Samsung Galaxy A24 4G cu Geam Camera, Compatibil Plus, Lime Green
@@ -2310,7 +2310,7 @@ MS-107182921097;13;103.9;Capac Spate Samsung Galaxy A25 5G cu Geam Camera, Compa
 MS-107182921098;13;100.9;Capac Spate Samsung Galaxy A25 5G cu Geam Camera, Compatibil Plus, Galben
 MS-107182921099;7;96.9;Capac Spate Samsung Galaxy A25 5G cu Geam Camera, Compatibil Plus, Fantasy Blue
 MS-107182921101;10;95.9;Capac Spate Samsung Galaxy A25 5G cu Geam Camera, Compatibil Plus, Albastru
-MS-107182921102;28;114.9;Capac Spate Samsung Galaxy A26 5G cu Geam Camera, Compatibil Plus, Negru
+MS-107182921102;27;114.9;Capac Spate Samsung Galaxy A26 5G cu Geam Camera, Compatibil Plus, Negru
 MS-107182921103;11;112.9;Capac Spate Samsung Galaxy A26 5G cu Geam Camera, Compatibil Plus, Alb
 MS-107182921104;11;112.9;Capac Spate Samsung Galaxy A26 5G cu Geam Camera, Compatibil Plus, Mentă
 MS-107182921105;6;112.9;Capac Spate Samsung Galaxy A26 5G cu Geam Camera, Compatibil Plus, Peach Pink
@@ -2345,7 +2345,7 @@ MS-107082268532;18;260.9;Display Samsung Galaxy A25 5G cu Rama, OLED Plus
 MS-107082268533;24;144.9;Display Samsung Galaxy A25 5G cu Rama, LCD Incell
 MS-107082268534;10;274.9;Display Samsung Galaxy A34 5G cu Rama, OLED Plus, Grafit
 MS-107082268535;14;144.9;Display Samsung Galaxy A34 5G cu Rama, LCD Incell, Grafit
-MS-107082268536;1;236.9;Display Samsung Galaxy A55 5G cu Rama, OLED Plus, Bleumarin
+MS-107082268536;0;236.9;Display Samsung Galaxy A55 5G cu Rama, OLED Plus, Bleumarin
 MS-107082268537;16;157.9;Display Samsung Galaxy A55 5G cu Rama, LCD Incell, Bleumarin
 MS-107082268547;0;233.9;Display Samsung Galaxy A37 5G cu Rama, OLED Plus, Gri Antracit
 MS-107082268548;12;152.9;Display Samsung Galaxy A37 5G cu Rama, LCD Incell, Gri Antracit
@@ -2663,7 +2663,7 @@ MS-107082025630;10;104.9;Camera Spate Ultra Wide Samsung Galaxy S21 / S21 Plus
 MS-107082081256;24;45.0;Suport Sertar Dual SIM Samsung Galaxy S21 FE, Grafit
 MS-107082085949;4;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S21, Roz
 MS-107082004638;3;45.0;Cablu Antena Coaxial Samsung Galaxy S20 Plus
-MS-107082073469;6;257.9;Camera Spate Wide & Telephoto Samsung Galaxy S20 Ultra
+MS-107082073469;5;257.9;Camera Spate Wide & Telephoto Samsung Galaxy S20 Ultra
 MS-107082004639;5;45.9;Cablu Antena Coaxial Samsung Galaxy S20 Plus - Versiune SUA (US)
 MS-107082077438;10;477.9;Display Samsung Galaxy S21 fara Rama, Original Recondiționat
 MS-107082079201;94;45.9;Cablu Antena Coaxial Samsung Galaxy S22 Ultra (Placa de Baza - Mufa Incarcare)
@@ -2937,7 +2937,7 @@ MS-107082073750;2;146.9;Camera Spate Samsung Galaxy S20 - Versiune SUA (US)
 MS-107082073751;4;145.9;Camera Spate Samsung Galaxy S20 Plus
 MS-107082073752;5;147.9;Camera Spate Wide & Telephoto & Ultra Wide Samsung Galaxy S21 - Versiune SUA (US)
 MS-107081017372;1;45.0;Capac Spate Samsung Galaxy S21 Ultra
-MS-107082011787;43;217.9;Baterie Samsung Galaxy S21 Plus, Original Service Pack
+MS-107082011787;42;217.9;Baterie Samsung Galaxy S21 Plus, Original Service Pack
 MS-107082079751;57;110.9;Baterie Samsung Galaxy S21 FE EB-BG990ABY
 MS-107082079753;11;47.9;Camera Frontala Selfie Samsung Galaxy S22 Ultra
 MS-107082083671;11;120.9;Baterie Samsung Galaxy S20 Ultra
@@ -3013,7 +3013,7 @@ MS-107082136534;27;45.0;Suport Sertar Dual SIM Samsung Galaxy S23 Ultra, Negru
 MS-107082136603;7;688.9;Display Samsung Galaxy S23 cu Rama, Original Recondiționat, Verde
 MS-107082136703;4;572.9;Display Samsung Galaxy S23 Plus cu Rama, Original Recondiționat, Verde
 MS-107082136502;5;1198.9;Display Samsung Galaxy S23 Ultra cu Rama, Original Recondiționat, Cream
-MS-107082136621;69;112.9;Placa Mufa Incarcare Samsung Galaxy S23, Premium
+MS-107082136621;68;112.9;Placa Mufa Incarcare Samsung Galaxy S23, Premium
 MS-107082136701;5;572.9;Display Samsung Galaxy S23 Plus cu Rama, Original Recondiționat, Negru
 MS-107082136704;3;572.9;Display Samsung Galaxy S23 Plus cu Rama, Original Recondiționat, Lavandă
 MS-107082136539;100;115.9;Placa Mufa Incarcare Samsung Galaxy S23 Ultra, Premium
@@ -3035,7 +3035,7 @@ MS-107082079757;7;61.9;Antena NFC si Incarcare Wireless Samsung Galaxy S21 FE
 MS-107082136543;15;118.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Lavandă
 MS-107082136542;17;122.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Verde
 MS-107082136544;9;119.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Grafit
-MS-107082136540;58;125.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Negru
+MS-107082136540;57;125.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Negru
 MS-107082136541;25;118.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Cream
 MS-107082136546;5;115.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Compatibil Plus, Verde Lime
 MS-107082136726;17;150.9;Difuzor Sonerie (Buzzer) Samsung Galaxy S23 Plus
@@ -3073,7 +3073,7 @@ MS-107070809012;2;838.9;Display Samsung Galaxy S23 Plus cu Rama, Original Servic
 MS-107082136756;5;117.9;Capac Spate Samsung Galaxy S23 Plus cu Geam Camera, Compatibil Plus, Albastru
 MS-107082136757;6;99.9;Capac Spate Samsung Galaxy S23 Plus cu Geam Camera, Compatibil Plus, Portocaliu
 MS-107070809001;22;1223.9;Display Samsung Galaxy S23 Ultra cu Rama, Original Service Pack, Cream
-MS-107070809003;18;1223.9;Display Samsung Galaxy S23 Ultra cu Rama, Original Service Pack, Grafit
+MS-107070809003;17;1223.9;Display Samsung Galaxy S23 Ultra cu Rama, Original Service Pack, Grafit
 MS-107070809008;7;724.9;Display Samsung Galaxy S23 cu Rama, Original Service Pack, Lavandă
 MS-107082136758;42;303.9;Camera Spate Wide & Telephoto & Ultrawide Samsung Galaxy S23 / S23 Plus / S24 și altele
 MS-107082128705;0;45.0;Suport Sertar SIM Samsung Galaxy S20, Cloud Pink
@@ -3289,7 +3289,7 @@ MS-107082131042;22;209.9;Creion S Pen Samsung Galaxy S24 Ultra, Titanium Yellow
 MS-107082131991;11;46.9;Geam Camera Spate Samsung Galaxy S24 Plus cu Rama, Black Onyx
 MS-107082131992;14;46.9;Geam Camera Spate Samsung Galaxy S24 Plus cu Rama, Marble Gray
 MS-107082086786;12;1279.9;Display Samsung Galaxy S24 Ultra cu Rama, Original Service Pack, Titanium Gray
-MS-107082086785;23;1263.9;Display Samsung Galaxy S24 Ultra cu Rama, Original Service Pack, Titanium Black
+MS-107082086785;22;1263.9;Display Samsung Galaxy S24 Ultra cu Rama, Original Service Pack, Titanium Black
 MS-107082086783;5;1239.9;Display Samsung Galaxy S24 Ultra cu Rama, Original Service Pack, Titanium Yellow
 MS-107082086781;100;634.9;Display Samsung Galaxy S24 fara Rama, Original Service Pack
 MS-107082131813;0;627.91;Rama Mijloc Carcasa Samsung Galaxy S24 Ultra, Original Service Pack, Titanium Yellow
@@ -3336,7 +3336,7 @@ MS-107082092539;2;181.9;Capac Spate Samsung Galaxy S20 Plus cu Geam Camera, Orig
 MS-107082092537;2;212.9;Capac Spate Samsung Galaxy S22 Plus cu Geam Camera, Original Service Pack, Sky Blue
 MS-107082092536;0;334.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Original Service Pack, Lavandă
 MS-107082092535;1;334.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Original Service Pack, Cream
-MS-107082092534;17;334.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Original Service Pack, Negru
+MS-107082092534;16;334.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Original Service Pack, Negru
 MS-107082092532;3;244.9;Capac Spate Samsung Galaxy S22 Ultra cu Geam Camera, Original Service Pack, Grafit
 MS-107082092531;2;244.9;Capac Spate Samsung Galaxy S22 Ultra cu Geam Camera, Original Service Pack, Roșu
 MS-107082092530;37;334.9;Capac Spate Samsung Galaxy S23 Ultra cu Geam Camera, Original Service Pack, Grafit
@@ -3359,7 +3359,7 @@ MS-107082092572;8;225.9;Capac Spate Samsung Galaxy S24 cu Geam Camera, Original 
 MS-107082092571;10;227.9;Capac Spate Samsung Galaxy S24 Plus cu Geam Camera, Original Service Pack, Amber Yellow
 MS-107082092570;0;228.9;Capac Spate Samsung Galaxy S23 Plus cu Geam Camera, Original Service Pack, Grafit
 MS-107082092568;15;228.9;Capac Spate Samsung Galaxy S24 Plus cu Geam Camera, Original Service Pack, Black Onyx
-MS-107082092567;8;209.9;Capac Spate Samsung Galaxy S23 cu Geam Camera, Original Service Pack, Cream
+MS-107082092567;7;209.9;Capac Spate Samsung Galaxy S23 cu Geam Camera, Original Service Pack, Cream
 MS-107082092566;13;240.9;Capac Spate Samsung Galaxy S24 cu Geam Camera, Original Service Pack, Cobalt Violet
 MS-107082092565;5;230.9;Capac Spate Samsung Galaxy S23 Plus cu Geam Camera, Original Service Pack, Lavandă
 MS-107082092564;13;231.9;Capac Spate Samsung Galaxy S23 cu Geam Camera, Original Service Pack, Grafit
@@ -3600,7 +3600,7 @@ MS-107182137519;7;227.9;Placa Mufa Incarcare Samsung Galaxy S24 Plus, Premium
 MS-107182137522;41;169.9;Placa Mufa Incarcare Samsung Galaxy S24 Ultra, Premium
 MS-107182137546;7;45.0;Suport Sertar Single SIM Samsung Galaxy S24 FE, Grafit
 MS-107182137547;7;45.0;Suport Sertar Single SIM Samsung Galaxy S24 FE, Gri
-MS-107182137549;13;45.0;Geam Camera Spate Samsung Galaxy S24 FE cu Rama
+MS-107182137549;12;45.0;Geam Camera Spate Samsung Galaxy S24 FE cu Rama
 MS-107183137199;16;470.9;Display Samsung Galaxy S24 FE cu Rama, Original Recondiționat, Grafit
 MS-107183137173;17;470.9;Display Samsung Galaxy S24 FE cu Rama, Original Recondiționat, Gri
 MS-107183137122;2;99.9;Cablu Antena Coaxial Samsung Galaxy S23 FE, Premium
@@ -3621,7 +3621,7 @@ MS-107183138869;6;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S25 Ul
 MS-107183138870;7;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S25 Ultra, Titanium Gray
 MS-107183138871;11;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S25 Ultra, Silver Titanium
 MS-107183138872;8;45.0;Suport Sertar Dual SIM Samsung Galaxy S25 / S25 Plus, Silver Shadow
-MS-107183138873;6;45.0;Suport Sertar Dual SIM Samsung Galaxy S25 / S25 Plus, Bleumarin
+MS-107183138873;5;45.0;Suport Sertar Dual SIM Samsung Galaxy S25 / S25 Plus, Bleumarin
 MS-107183138874;4;45.0;Suport Sertar Dual SIM Samsung Galaxy S25 / S25 Plus, Mentă
 MS-107183138875;2;45.0;Suport Sertar Dual SIM Samsung Galaxy S25 / S25 Plus, Albastru Gheață
 MS-107183138877;8;45.0;Suport Sertar Single SIM Samsung Galaxy S25 / S25 Plus, Bleumarin
@@ -3661,7 +3661,7 @@ MS-107082233358;5;337.9;Capac Spate Samsung Galaxy S25 Ultra cu Geam Camera, Ori
 MS-107082233359;100;291.9;Capac Spate Samsung Galaxy S25 Ultra cu Geam Camera, Original Service Pack, Titanium Black
 MS-107082233360;28;322.9;Capac Spate Samsung Galaxy S25 Ultra cu Geam Camera, Original Service Pack, Titanium White Silver
 MS-107082233377;20;99.9;Camera Spate Ultra Wide Samsung Galaxy S25 Ultra, Premium
-MS-107082233378;12;162.9;Camera Spate Telephoto Samsung Galaxy S24 FE, Premium
+MS-107082233378;11;162.9;Camera Spate Telephoto Samsung Galaxy S24 FE, Premium
 MS-107082546354;89;178.9;Baterie Samsung Galaxy S24 Plus, Original Service Pack
 MS-107082546358;40;47.9;Adeziv Capac Spate Samsung Galaxy S22 Plus, Original Service Pack
 MS-107082546359;27;232.9;Capac Spate Samsung Galaxy S22 Plus cu Geam Camera, Original Service Pack, Cream
@@ -3687,7 +3687,7 @@ MS-107082546599;29;62.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy S25 
 MS-107083546411;22;47.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy S25 Plus / S26 Plus
 MS-107083546412;19;48.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy S24 FE
 MS-107083546427;24;131.9;Placa Mufa Incarcare Samsung Galaxy S25 Ultra, Premium
-MS-107083546539;23;485.9;Camera Spate Samsung Galaxy S23 Ultra
+MS-107083546539;22;485.9;Camera Spate Samsung Galaxy S23 Ultra
 MS-107082112122;16;120.9;Camera Frontala Selfie Samsung Galaxy S22 / S22 Plus, Original Service Pack
 MS-107082112187;5;128.9;Cablu Antena Coaxial Samsung Galaxy S24 FE
 MS-107082132361;2;879.9;Display Samsung Galaxy S25 Plus fara Rama, Original Recondiționat
@@ -3851,9 +3851,9 @@ MS-107282225757;11;95.9;Cablu Antena Coaxial Samsung Galaxy S25 Ultra (Placa de 
 MS-107282225758;4;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy S25 Ultra, Premium
 MS-107282225760;3;45.0;Creion S Pen Samsung Galaxy S25 Ultra
 MS-107282225761;4;106.9;Camera Frontala Selfie Samsung Galaxy S24 FE, Premium
-MS-107282225762;11;115.9;Camera Spate Principala (Wide) Samsung Galaxy S24 FE, Premium
+MS-107282225762;10;115.9;Camera Spate Principala (Wide) Samsung Galaxy S24 FE, Premium
 MS-107282225764;2;46.9;Cablu Flex Butoane Pornire si Volum Samsung Galaxy S24 FE, Premium
-MS-107282225763;8;115.9;Camera Spate Ultra Wide Samsung Galaxy S24 FE, Premium
+MS-107282225763;7;115.9;Camera Spate Ultra Wide Samsung Galaxy S24 FE, Premium
 MS-107282225765;5;45.0;Antena NFC si Incarcare Wireless Samsung Galaxy S24 FE
 MS-107282225766;0;46.9;Difuzor Casca Apel Samsung Galaxy S24 FE
 MS-107282225768;19;45.0;Adeziv Capac Spate Samsung Galaxy S24 FE
@@ -3910,7 +3910,7 @@ MS-107182116525;0;431.9;Display Samsung Galaxy S24 Ultra cu Rama, OLED Plus, Tit
 MS-107182116526;22;431.9;Display Samsung Galaxy S24 Ultra cu Rama, OLED Plus, Titanium Gray
 MS-107182116527;13;431.9;Display Samsung Galaxy S24 Ultra cu Rama, OLED Plus, Titanium Yellow
 MS-107182116528;20;604.9;Display Samsung Galaxy S23 Ultra cu Rama, Compatibil, Sky Blue
-MS-107182116529;59;604.9;Display Samsung Galaxy S23 Ultra cu Rama, Compatibil, Negru
+MS-107182116529;58;604.9;Display Samsung Galaxy S23 Ultra cu Rama, Compatibil, Negru
 MS-107182116530;17;604.9;Display Samsung Galaxy S23 Ultra cu Rama, Compatibil, Cream
 MS-107182116531;29;604.9;Display Samsung Galaxy S23 Ultra cu Rama, Compatibil, Verde
 MS-107182116532;11;604.9;Display Samsung Galaxy S23 Ultra cu Rama, Compatibil, Lavandă
@@ -4105,7 +4105,7 @@ MS-107183200649;2;534.9;Rama Mijloc Carcasa Samsung Galaxy S25 Ultra, Original S
 MS-107183200651;1;587.9;Rama Mijloc Carcasa Samsung Galaxy S25 Ultra, Original Service Pack, Titanium Gray
 MS-107183200656;2;62.9;Difuzor Sonerie (Buzzer) Samsung Galaxy S26 Ultra
 MS-107183200657;2;96.9;Difuzor Casca Apel Samsung Galaxy S26
-MS-107183200662;4;410.9;Display Samsung Galaxy S21 Ultra cu Rama, OLED Plus, Negru
+MS-107183200662;3;410.9;Display Samsung Galaxy S21 Ultra cu Rama, OLED Plus, Negru
 MS-107183200663;5;410.9;Display Samsung Galaxy S21 Ultra cu Rama, OLED Plus, Argintiu
 MS-107183200664;22;420.9;Display Samsung Galaxy S22 Ultra cu Rama, OLED Plus, Negru
 MS-107183200665;4;420.9;Display Samsung Galaxy S22 Ultra cu Rama, OLED Plus, Alb
@@ -4213,7 +4213,7 @@ MS-107182923039;5;601.9;Display Samsung Galaxy S25 cu Rama, OLED Plus, Pink Gold
 MS-107182923048;3;757.9;Display Samsung Galaxy S25 Ultra cu Rama, Compatibil, Titanium Pink Gold
 MS-107182923049;12;757.9;Display Samsung Galaxy S25 Ultra cu Rama, Compatibil, Titanium Jet Black
 MS-107182923050;8;757.9;Display Samsung Galaxy S25 Ultra cu Rama, Compatibil, Titanium White Silver
-MS-107182923024;4;588.9;Display Samsung Galaxy S22 cu Rama, OLED Plus, Negru
+MS-107182923024;3;588.9;Display Samsung Galaxy S22 cu Rama, OLED Plus, Negru
 MS-107182923023;4;588.9;Display Samsung Galaxy S22 cu Rama, OLED Plus, Pink Gold
 MS-107182923293;6;57.9;Difuzor Casca Apel Samsung Galaxy S25 FE cu Capac Antena
 MS-107182923295;22;135.9;Baterie Samsung Galaxy S25 Edge
@@ -4624,7 +4624,7 @@ MS-107182192414;7;141.9;Capac Spate Samsung Galaxy Z Flip 6, Compatibil Plus, Ga
 MS-107182192415;7;214.9;Camera Spate Principala (Wide) Samsung Galaxy Z Flip 6, Premium
 MS-107182192416;1;114.9;Camera Spate Ultra Wide Samsung Galaxy Z Flip 6, Premium
 MS-107182192490;4;45.9;Geam Camera Spate Samsung Galaxy Z Flip 6 cu Rama, Galben
-MS-107182192419;2;47.9;Geam Camera Spate Samsung Galaxy Z Flip 6 cu Rama, Mentă
+MS-107182192419;1;47.9;Geam Camera Spate Samsung Galaxy Z Flip 6 cu Rama, Mentă
 MS-107182136310;6;97.9;Baterie Secundara Samsung Galaxy Z Flip 3
 MS-107182136311;5;98.9;Baterie Samsung Galaxy Z Flip 3 EB-BF711ABY
 MS-107182136312;5;111.9;Baterie Samsung Galaxy Z Fold 5 EB-BF946ABY
@@ -4634,7 +4634,7 @@ MS-107182136322;6;564.9;Display Exterior (Cover Screen) Samsung Galaxy Z Fold 6 
 MS-107182137582;5;99.9;Baterie Secundara Samsung Galaxy Z Fold 3
 MS-107183137120;8;1485.9;Display Interior (Principal) Samsung Galaxy Z Flip 5 cu Rama, Original Recondiționat, Mentă
 MS-107183137121;5;1485.9;Display Interior (Principal) Samsung Galaxy Z Flip 5 cu Rama, Original Recondiționat, Lavandă
-MS-107183138162;2;1211.9;Display Interior (Principal) Samsung Galaxy Z Fold 2 cu Rama, Original Recondiționat, Mystic Bronze
+MS-107183138162;1;1211.9;Display Interior (Principal) Samsung Galaxy Z Fold 2 cu Rama, Original Recondiționat, Mystic Bronze
 MS-107183123840;8;284.9;Display Exterior (Cover Screen) Samsung Galaxy Z Flip 4 fara Rama, Original Service Pack, Albastru
 MS-107183123868;4;1677.9;Display Interior (Principal) Samsung Galaxy Z Flip 4 cu Rama, Original Service Pack, Bleumarin
 MS-107183123869;5;1992.9;Display Interior (Principal) Samsung Galaxy Z Flip 3 cu Rama, Original Service Pack, Alb
@@ -4725,7 +4725,7 @@ MS-107282225622;2;128.9;Baterie Secundara Samsung Galaxy Z Fold 4
 MS-107282225623;1;128.9;Baterie Samsung Galaxy Z Fold 3 EB-BF926ABY
 MS-107282225624;4;128.9;Baterie Secundara Samsung Galaxy Z Fold 3
 MS-107282225626;2;128.9;Baterie Secundara Samsung Galaxy Z Flip 3
-MS-107282225625;8;128.9;Baterie Samsung Galaxy Z Flip 3 EB-BF711ABY
+MS-107282225625;7;128.9;Baterie Samsung Galaxy Z Flip 3 EB-BF711ABY
 MS-107282225463;4;45.0;Suport Sertar Dual SIM Samsung Galaxy Z Fold 7, Blue Shadow
 MS-107282225464;5;45.0;Suport Sertar Dual SIM Samsung Galaxy Z Fold 7, Silver Shadow
 MS-107282225465;4;45.0;Suport Sertar Dual SIM Samsung Galaxy Z Fold 7
@@ -4977,7 +4977,7 @@ MS-107082010791;0;116.9;Creion S Pen Samsung Galaxy Tab S7, Negru
 MS-107082010792;0;115.9;Creion S Pen Samsung Galaxy Tab S7, Albastru
 MS-107082081529;11;45.0;Placa Mufa Incarcare Samsung Galaxy Tab A7, Compatibil Plus
 MS-107082081530;54;131.9;Baterie Samsung Galaxy Tab A7
-MS-107082035101;35;315.9;Display Samsung Galaxy Tab S7 FE fara Rama, Original Recondiționat, Negru
+MS-107082035101;34;315.9;Display Samsung Galaxy Tab S7 FE fara Rama, Original Recondiționat, Negru
 MS-107082110222;4;45.0;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy Tab A8
 MS-107082110221;6;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy Tab A8
 MS-107082110220;100;60.9;Placa Mufa Incarcare Samsung Galaxy Tab A8, Premium
@@ -5059,16 +5059,16 @@ MS-107082141220;8;114.9;Creion S Pen Samsung Galaxy Tab S9 FE / Tab S9 FE Plus, 
 MS-107082131461;30;243.9;Display Samsung Galaxy Tab S9 FE Plus fara Rama, Original Recondiționat, Negru
 MS-107082131464;47;242.9;Display Samsung Galaxy Tab S9 FE fara Rama, Original Recondiționat, Negru
 MS-107082131463;15;176.9;Display Samsung Galaxy Tab A9 fara Rama, Original Recondiționat, Negru
-MS-107082131462;59;238.9;Display Samsung Galaxy Tab A9 Plus fara Rama, Original Recondiționat, Negru
+MS-107082131462;58;238.9;Display Samsung Galaxy Tab A9 Plus fara Rama, Original Recondiționat, Negru
 MS-107082132120;5;183.9;Placa Mufa Incarcare Samsung Galaxy Tab S9 Ultra (WiFi), Premium
 MS-107082132121;2;48.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy Tab S9 Ultra
 MS-107082132122;5;48.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy Tab S9 Plus
 MS-107082132123;4;48.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy Tab S9
 MS-107082132124;2;172.9;Placa Mufa Incarcare Samsung Galaxy Tab S9 Plus (WiFi), Premium
-MS-107082110202;27;179.9;Display Samsung Galaxy Tab A9 (WiFi) fara Rama, Original Recondiționat, Negru
+MS-107082110202;26;179.9;Display Samsung Galaxy Tab A9 (WiFi) fara Rama, Original Recondiționat, Negru
 MS-107082077934;4;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab A7 Lite, Gri
 MS-107082024236;5;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab S6 Lite, Argintiu
-MS-107082024233;11;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab S6 Lite, Oxford Blue
+MS-107082024233;10;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab S6 Lite, Oxford Blue
 MS-107082024235;4;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab S6 Lite, Deep Blue
 MS-107082024232;9;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab S6 Lite, Angora Blue
 MS-107082024231;2;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy Tab S6 Lite
@@ -5155,7 +5155,7 @@ MS-107182136707;6;45.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy Tab S
 MS-107182136718;25;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy Tab A9 Plus
 MS-107182136719;5;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy Tab S8 Plus
 MS-107182136721;2;179.9;Baterie Samsung Galaxy Tab Active Pro / Tab Active 4 Pro EB-BT545ABY
-MS-107182136724;6;45.0;Suport Sertar SIM Samsung Galaxy Tab A8 (WiFi), Gri
+MS-107182136724;5;45.0;Suport Sertar SIM Samsung Galaxy Tab A8 (WiFi), Gri
 MS-107182137227;5;46.9;Cablu Flex Butoane Pornire si Volum Samsung Galaxy Tab S9 Ultra, Premium
 MS-107182137226;15;58.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy Tab S9 FE
 MS-107182137228;5;62.9;Senzor Amprenta cu Cablu Flex Samsung Galaxy Tab S9 FE Plus, Premium, Gri
@@ -5319,7 +5319,7 @@ MS-107082002139;1;293.9;Carcasa Spate Completa iPhone X, Compatibil Plus, Gri Sp
 MS-107082002138;1;235.9;Carcasa Spate Completa iPhone X, Compatibil Plus, Argintiu
 MS-107082001559;6;45.0;Cablu Flex Mufa Incarcare Lightning iPhone 8
 MS-107082001861;19;45.0;Adeziv Display iPhone 8 (rezistent la apa)
-MS-107082001862;7;45.0;Adeziv Display iPhone 8 (rezistent la apa)
+MS-107082001862;6;45.0;Adeziv Display iPhone 8 (rezistent la apa)
 MS-107082001573;16;45.0;Adeziv Display iPhone 8 Plus (rezistent la apa)
 MS-107082001572;4;45.0;Adeziv Display iPhone 8 Plus (rezistent la apa)
 MS-107082001531;3;58.9;Cablu Flex Mufa Incarcare Lightning iPhone 8, Auriu
@@ -5429,7 +5429,7 @@ MS-107082003133;11;46.9;Cablu Flex Butoane Pornire / Volum iPhone XR
 MS-107082006474;2;45.9;Cablu Flex Antena WiFi iPhone XR
 MS-107082069101;100;215.9;Display iPhone 11, Original Reconditionat
 MS-107082069301;0;358.9;Display iPhone 11 Pro, Original Reconditionat
-MS-107082069201;27;424.9;Display iPhone 11 Pro Max, Original Reconditionat
+MS-107082069201;26;424.9;Display iPhone 11 Pro Max, Original Reconditionat
 MS-107082002294;15;45.0;Geam Camera Spate iPhone X cu Rama (Safir), Premium, Gri Spatial
 MS-107082002295;2;57.9;Geam Camera Spate iPhone X cu Rama (Safir), Premium, Argintiu
 MS-107082002296;6;48.9;Geam Camera Spate iPhone XS / XS Max cu Rama (Safir), Premium, Gri Spatial
@@ -5540,7 +5540,7 @@ MS-107082002569;2;45.0;Adeziv Capac Spate iPhone XS
 MS-107082002572;3;45.9;Capac Spate (Sticla) iPhone XS (fara logo) Gaura Camera Mare, Auriu
 MS-107082003148;2;45.0;Adeziv Capac Spate iPhone XR
 MS-107082069185;10;45.0;Adeziv Baterie iPhone 11
-MS-107082069358;11;45.0;Adeziv Baterie iPhone 11 Pro
+MS-107082069358;10;45.0;Adeziv Baterie iPhone 11 Pro
 MS-107082069246;6;45.0;Adeziv Baterie iPhone 11 Pro Max
 MS-107082003150;7;45.9;Butoane Exterioare Pornire / Volum iPhone XR, Alb
 MS-107082069362;12;45.0;Butoane Exterioare Pornire / Volum iPhone 11 Pro / 11 Pro Max, Auriu
@@ -5570,7 +5570,7 @@ MS-107082004809;100;146.9;Display iPhone 8, LCD Incell
 MS-107082004814;100;139.9;Display iPhone XS, LCD Incell
 MS-107082004811;86;173.9;Display iPhone 8 Plus, LCD Incell
 MS-107082004813;100;139.9;Display iPhone X, LCD Incell
-MS-107082074628;91;128.9;Baterie iPhone SE (2020), Premium
+MS-107082074628;90;128.9;Baterie iPhone SE (2020), Premium
 MS-107082069305;0;147.9;Display iPhone 11 Pro, LCD Incell
 MS-107082069206;100;145.9;Display iPhone 11 Pro Max, LCD Incell
 MS-107082069106;100;146.9;Display iPhone 11, LCD Incell
@@ -5825,7 +5825,7 @@ MS-107082089991;0;138.9;Carcasa Spate Completa iPhone SE (2020), Original Demont
 MS-107082089993;17;171.9;Carcasa Spate Completa iPhone SE (2020), Original Demontat Grad B, Alb
 MS-107082089996;36;150.9;Carcasa Spate Completa iPhone SE (2020), Original Demontat Grad C, Alb
 MS-107082089952;23;250.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad A, Rosu - Versiune SUA (US)
-MS-107082089955;62;211.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad B, Negru - Versiune SUA (US)
+MS-107082089955;61;211.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad B, Negru - Versiune SUA (US)
 MS-107082089958;12;211.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad B, Verde - Versiune SUA (US)
 MS-107082089971;9;316.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad B, Auriu - Versiune SUA (US)
 MS-107082089974;0;265.89;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad C, Argintiu - Versiune SUA (US)
@@ -5835,7 +5835,7 @@ MS-107082089953;0;230.89;Carcasa Spate Completa iPhone 12, Original Demontat Gra
 MS-107082089954;0;230.89;Carcasa Spate Completa iPhone 12, Original Demontat Grad A, Albastru - Versiune SUA (US)
 MS-107082089960;48;188.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad C, Negru - Versiune SUA (US)
 MS-107082089963;1;188.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad C, Verde - Versiune SUA (US)
-MS-107082089969;16;316.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad B, Grafit - Versiune SUA (US)
+MS-107082089969;15;316.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad B, Grafit - Versiune SUA (US)
 MS-107082089975;4;285.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad C, Auriu - Versiune SUA (US)
 MS-107082089976;12;285.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad C, Albastru Pacific - Versiune SUA (US)
 MS-107082089985;8;321.9;Carcasa Spate Completa iPhone 12 Pro Max, Original Demontat Grad C, Grafit - Versiune SUA (US)
@@ -5947,7 +5947,7 @@ MS-107082081854;32;45.0;Geam Camera Spate iPhone 13 Pro / 13 Pro Max, Compatibil
 MS-107082082982;14;58.9;Camera Frontala Selfie iPhone 12 Pro Max
 MS-107082080927;100;92.9;Antena NFC si Incarcare Wireless iPhone 13
 MS-107082080545;69;45.0;Cititor Card SIM Single SIM iPhone 13
-MS-107082080524;63;58.9;Cablu Flex Antena Bluetooth iPhone 13
+MS-107082080524;62;58.9;Cablu Flex Antena Bluetooth iPhone 13
 MS-107082080647;7;45.0;Cablu Flex Antena Bluetooth iPhone 13 Mini
 MS-107082080764;11;62.9;Cablu Flex Antena WiFi iPhone 13 Pro
 MS-107082080765;20;64.9;Cablu Flex Antena WiFi iPhone 13 Pro Max
@@ -5995,7 +5995,7 @@ MS-107082081874;3;59.9;Capac Spate (Sticla) iPhone 12 Mini (fara logo) Gaura Cam
 MS-107085042472;22;91.9;Capac Spate (Sticla) iPhone 13 (fara logo) Gaura Camera Mare, Alb (Starlight)
 MS-107085042475;20;92.9;Capac Spate (Sticla) iPhone 13 (fara logo) Gaura Camera Mare, Roz
 MS-107085042473;28;64.9;Capac Spate (Sticla) iPhone 13 (fara logo) Gaura Camera Mare, Negru (Midnight)
-MS-107085042474;7;89.9;Capac Spate (Sticla) iPhone 13 (fara logo) Gaura Camera Mare, Albastru
+MS-107085042474;6;89.9;Capac Spate (Sticla) iPhone 13 (fara logo) Gaura Camera Mare, Albastru
 MS-107085042476;6;64.9;Capac Spate (Sticla) iPhone 13 (fara logo) Gaura Camera Mare, Rosu
 MS-107085042487;14;114.9;Capac Spate (Sticla) iPhone 13 Pro Max (fara logo) Gaura Camera Mare, Auriu
 MS-107085042477;7;106.9;Capac Spate (Sticla) iPhone 13 Mini (fara logo) Gaura Camera Mare, Alb (Starlight)
@@ -6302,7 +6302,7 @@ MS-107082002485;2;311.9;Carcasa Spate Completa iPhone 13 Mini, Compatibil Plus, 
 MS-107082128745;3;59.9;Butoane Exterioare Pornire / Volum iPhone 14 Pro / 14 Pro Max, Argintiu
 MS-107082128746;12;59.9;Butoane Exterioare Pornire / Volum iPhone 14 Pro / 14 Pro Max, Auriu
 MS-107082128744;31;62.9;Butoane Exterioare Pornire / Volum iPhone 14 Pro / 14 Pro Max, Negru Spatial
-MS-107082128747;11;59.9;Butoane Exterioare Pornire / Volum iPhone 14 Pro / 14 Pro Max, Mov Inchis
+MS-107082128747;10;59.9;Butoane Exterioare Pornire / Volum iPhone 14 Pro / 14 Pro Max, Mov Inchis
 MS-107082129129;4;114.9;Cablu Flex Mufa Incarcare Lightning iPhone 14, Premium, Mov
 MS-107082129131;11;114.9;Cablu Flex Mufa Incarcare Lightning iPhone 14, Premium, Albastru
 MS-107082129130;4;114.9;Cablu Flex Mufa Incarcare Lightning iPhone 14, Premium, Rosu
@@ -6315,9 +6315,9 @@ MS-107082129032;26;46.9;Cablu Flex Butoane Pornire / Volum iPhone 14 Plus
 MS-107082129033;6;61.9;Motor Vibratii (Taptic Engine) iPhone 14 Plus
 MS-107082129134;22;45.0;Motor Vibratii (Taptic Engine) iPhone 14
 MS-107082128750;49;49.9;Difuzor Casca Apel iPhone 14 Pro Max
-MS-107082128636;18;45.9;Motor Vibratii (Taptic Engine) iPhone 14 Pro
+MS-107082128636;17;45.9;Motor Vibratii (Taptic Engine) iPhone 14 Pro
 MS-107082128756;24;45.0;Sertar SIM iPhone 14 Pro / 14 Pro Max, Mov Inchis
-MS-107082129034;58;45.0;Geam Camera Spate iPhone 14 / 14 Plus, Compatibil Plus
+MS-107082129034;57;45.0;Geam Camera Spate iPhone 14 / 14 Plus, Compatibil Plus
 MS-107082128755;12;45.0;Sertar SIM iPhone 14 Pro / 14 Pro Max, Negru Spatial
 MS-107082128754;83;45.0;Geam Camera Spate iPhone 14 Pro / 14 Pro Max, Compatibil Plus
 MS-107082129035;7;57.9;Cablu Flex Antena WiFi iPhone 14 Plus
@@ -6536,7 +6536,7 @@ MS-107082006212;14;263.9;Carcasa Spate Completa iPhone 12 Mini, Original Demonta
 MS-107082006206;1;282.9;Carcasa Spate Completa iPhone 13 Mini, Original Demontat Grad C, Rosu - Versiune EU
 MS-107082006214;6;413.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad B, Auriu - Versiune EU
 MS-107082211034;29;305.9;Carcasa Spate Completa iPhone 13, Original Demontat Grad C, Albastru - Versiune EU
-MS-107082006243;18;45.0;Adeziv Baterie iPhone 13
+MS-107082006243;17;45.0;Adeziv Baterie iPhone 13
 MS-107082006250;7;404.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad A, Argintiu - Versiune SUA (US)
 MS-107082006246;8;296.9;Carcasa Spate Completa iPhone 12 Mini, Original Demontat Grad B, Albastru - Versiune EU
 MS-107082006247;18;311.9;Carcasa Spate Completa iPhone 12 Mini, Original Demontat Grad B, Negru - Versiune EU
@@ -6552,7 +6552,7 @@ MS-107085002157;69;47.9;Geam Camera Spate iPhone 13 / 13 Mini, Albastru
 MS-107085002158;15;45.0;Geam Camera Spate iPhone 13 / 13 Mini, Rosu
 MS-107085002159;31;45.9;Geam Camera Spate iPhone 13 / 13 Mini, Roz
 MS-107085002163;37;47.9;Geam Camera Spate iPhone 14 Pro / 14 Pro Max, Argintiu
-MS-107085002165;98;45.9;Geam Camera Spate iPhone 14 / 14 Plus, Negru
+MS-107085002165;93;45.9;Geam Camera Spate iPhone 14 / 14 Plus, Negru
 MS-107085002150;43;49.9;Geam Camera Spate iPhone 13 Pro / 13 Pro Max, Auriu
 MS-107085002160;21;45.9;Geam Camera Spate iPhone 13 / 13 Mini, Verde Alpin
 MS-107085002166;70;45.9;Geam Camera Spate iPhone 14 / 14 Plus, Argintiu
@@ -6587,7 +6587,7 @@ MS-107082211074;0;431.9;Carcasa Spate Completa iPhone 13 Pro Max, Original Demon
 MS-107082117778;0;385.9;Carcasa Spate Completa iPhone 13 Pro, Original Demontat Grad B, Grafit - Versiune EU
 MS-107082117779;5;346.9;Carcasa Spate Completa iPhone 13 Pro, Original Demontat Grad C, Grafit - Versiune EU
 MS-107082166324;8;385.9;Carcasa Spate Completa iPhone 13 Pro, Original Demontat Grad B, Verde Alpin - Versiune EU
-MS-107082006279;9;415.9;Carcasa Spate Completa iPhone 12 Pro Max, Original Demontat Grad B, Auriu - Versiune EU
+MS-107082006279;8;415.9;Carcasa Spate Completa iPhone 12 Pro Max, Original Demontat Grad B, Auriu - Versiune EU
 MS-107082585474;7;413.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad B, Grafit - Versiune EU
 MS-107082585475;0;343.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad C, Grafit - Versiune EU
 MS-107082140742;4;45.0;Capac Spate (Sticla) iPhone 11 Pro Max
@@ -6687,7 +6687,7 @@ MS-107082085473;5;263.9;Capac Spate (Sticla) iPhone 14 Plus cu MagSafe (fara log
 MS-107082085478;0;123.9;Capac Spate (Sticla) iPhone 14 Plus cu MagSafe, Original Demontat Grad A, Alb (Starlight)
 MS-107082082707;100;143.9;Display iPhone 12 / 12 Pro, LCD Incell
 MS-107085002170;27;45.0;Geam Camera Spate iPhone 14 / 14 Plus, Galben
-MS-107082075590;37;361.9;Carcasa Spate Completa iPhone 13, Original Demontat Grad B, Roz - Versiune EU
+MS-107082075590;36;361.9;Carcasa Spate Completa iPhone 13, Original Demontat Grad B, Roz - Versiune EU
 MS-107082011104;0;1340.9;Display iPhone 12 Pro Max, Original Service Pack
 MS-107082011106;0;499.9;Display iPhone 11 Pro, Original Service Pack
 MS-107082011100;9;625.9;Display iPhone 12 Pro, Original Service Pack
@@ -6809,16 +6809,16 @@ MS-107082022461;34;155.9;Baterie iPhone 14 Plus Capacitate Marita, Compatibil
 MS-107082022462;100;163.9;Baterie iPhone 14 Pro Capacitate Marita, Compatibil
 MS-107082022463;100;184.9;Baterie iPhone 14 Pro Max Capacitate Marita, Compatibil
 MS-107082022476;100;146.9;Baterie iPhone 11 Pro Max, Compatibil
-MS-107082022479;46;151.9;Baterie iPhone 12 Pro Max, Compatibil
-MS-107082022484;95;143.9;Baterie iPhone 14, Compatibil
+MS-107082022479;45;151.9;Baterie iPhone 12 Pro Max, Compatibil
+MS-107082022484;85;143.9;Baterie iPhone 14, Compatibil
 MS-107082022496;100;127.9;Baterie iPhone XS, Compatibil
 MS-107082022450;100;129.9;Baterie iPhone 11 Capacitate Marita, Compatibil
 MS-107082022456;100;140.9;Baterie iPhone 13 Capacitate Marita, Compatibil
-MS-107082022459;77;180.9;Baterie iPhone 13 Pro Max Capacitate Marita, Compatibil
+MS-107082022459;76;180.9;Baterie iPhone 13 Pro Max Capacitate Marita, Compatibil
 MS-107082022460;100;149.9;Baterie iPhone 14 Capacitate Marita, Compatibil
 MS-107082022470;21;129.9;Baterie iPhone X Capacitate Marita, Compatibil
 MS-107082022473;47;135.9;Baterie iPhone XS Max Capacitate Marita, Compatibil
-MS-107082022478;80;123.9;Baterie iPhone 12 Mini, Compatibil
+MS-107082022478;76;123.9;Baterie iPhone 12 Mini, Compatibil
 MS-107082022481;100;124.9;Baterie iPhone 13 Mini, Compatibil
 MS-107082022482;100;147.9;Baterie iPhone 13 Pro, Compatibil
 MS-107082022485;29;149.9;Baterie iPhone 14 Plus, Compatibil
@@ -6828,10 +6828,10 @@ MS-107082022466;97;113.9;Baterie iPhone 8 Capacitate Marita, Compatibil
 MS-107082022467;14;119.9;Baterie iPhone 8 Plus Capacitate Marita, Compatibil
 MS-107082022469;12;113.9;Baterie iPhone SE (2020) Capacitate Marita, Compatibil
 MS-107082022477;100;124.9;Baterie iPhone 12 / 12 Pro, Compatibil
-MS-107082022483;34;165.9;Baterie iPhone 13 Pro Max, Compatibil
-MS-107082022487;36;169.9;Baterie iPhone 14 Pro Max, Compatibil
+MS-107082022483;30;165.9;Baterie iPhone 13 Pro Max, Compatibil
+MS-107082022487;29;169.9;Baterie iPhone 14 Pro Max, Compatibil
 MS-107082022493;11;105.9;Baterie iPhone SE (2022), Compatibil
-MS-107082022495;87;114.9;Baterie iPhone XR, Compatibil
+MS-107082022495;84;114.9;Baterie iPhone XR, Compatibil
 MS-107082022457;91;129.9;Baterie iPhone 13 Mini Capacitate Marita, Compatibil
 MS-107082022468;31;118.9;Baterie iPhone SE (2022) Capacitate Marita, Compatibil
 MS-107082022471;71;120.9;Baterie iPhone XR Capacitate Marita, Compatibil
@@ -6870,7 +6870,7 @@ MS-107082052193;12;2006.9;Display iPhone 14 Pro Max, Original Service Pack
 MS-107082080193;10;111.9;Camera Spate iPhone 13 / 13 Mini, Compatibil Plus
 MS-107082080192;5;116.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Plus, Premium, Galben
 MS-107082080191;5;114.9;Cablu Flex Mufa Incarcare Lightning iPhone 14, Premium, Galben
-MS-107082134885;46;103.9;Cablu Flex Butoane Pornire / Volum iPhone 14 Pro Max
+MS-107082134885;45;103.9;Cablu Flex Butoane Pornire / Volum iPhone 14 Pro Max
 MS-107082130525;100;90.9;Cablu Flex Senzor Proximitate iPhone 15, Premium
 MS-107082130424;100;58.9;Cablu Flex Senzor Proximitate iPhone 15 Pro
 MS-107082130324;84;61.9;Cablu Flex Senzor Proximitate iPhone 15 Pro Max
@@ -6901,7 +6901,7 @@ MS-107082130623;29;45.0;Sertar SIM iPhone 15 / 15 Plus, Galben
 MS-107082130622;2;45.0;Sertar SIM iPhone 15 / 15 Plus, Verde
 MS-107082130621;14;45.0;Sertar SIM iPhone 15 / 15 Plus, Albastru
 MS-107082130620;100;45.0;Sertar SIM iPhone 15 / 15 Plus, Negru
-MS-107082130328;38;45.0;Sertar SIM iPhone 15 Pro / 15 Pro Max, Titan Natural
+MS-107082130328;37;45.0;Sertar SIM iPhone 15 Pro / 15 Pro Max, Titan Natural
 MS-107082130327;27;45.0;Sertar SIM iPhone 15 Pro / 15 Pro Max, Titanium Blue
 MS-107082130326;30;45.0;Sertar SIM iPhone 15 Pro / 15 Pro Max, Titan Alb
 MS-107082130325;24;45.0;Sertar SIM iPhone 15 Pro / 15 Pro Max, Titan Negru
@@ -6912,7 +6912,7 @@ MS-107082130526;93;129.9;Cablu Flex Blitz (Lanterna) iPhone 15
 MS-107082130335;15;120.9;Cablu Flex Antena WiFi iPhone 15 Pro Max
 MS-107082130426;100;60.9;Cablu Flex Antena WiFi iPhone 15 Pro
 MS-107085004389;8;408.9;Carcasa Spate Completa iPhone 14 Pro Max, Compatibil Plus, Negru Spatial - Versiune EU
-MS-107085004388;6;408.9;Carcasa Spate Completa iPhone 14 Pro Max, Compatibil Plus, Argintiu - Versiune EU
+MS-107085004388;5;408.9;Carcasa Spate Completa iPhone 14 Pro Max, Compatibil Plus, Argintiu - Versiune EU
 MS-107085004387;4;408.9;Carcasa Spate Completa iPhone 14 Pro Max, Compatibil Plus, Auriu - Versiune EU
 MS-107085004386;11;408.9;Carcasa Spate Completa iPhone 14 Pro Max, Compatibil Plus, Mov Inchis - Versiune EU
 MS-107085004385;9;534.9;Carcasa Spate Completa iPhone 14 Pro, Compatibil Plus, Negru Spatial - Versiune EU
@@ -6956,7 +6956,7 @@ MS-107082130303;29;45.0;Geam Camera Spate iPhone 15 Pro, Compatibil Plus
 MS-107082130530;100;172.9;Camera Frontala Selfie iPhone 15
 MS-107082130344;35;217.9;Camera Frontala Selfie iPhone 15 Pro Max
 MS-107082130531;26;99.9;Difuzor Sonerie (Buzzer) iPhone 15
-MS-107082130432;38;89.9;Difuzor Sonerie (Buzzer) iPhone 15 Pro
+MS-107082130432;37;89.9;Difuzor Sonerie (Buzzer) iPhone 15 Pro
 MS-107082130345;17;104.9;Difuzor Sonerie (Buzzer) iPhone 15 Pro Max
 MS-107082130532;34;111.9;Motor Vibratii (Taptic Engine) iPhone 15
 MS-107082130433;8;120.9;Motor Vibratii (Taptic Engine) iPhone 15 Pro
@@ -7183,7 +7183,7 @@ MS-107082022432;38;144.9;Cablu Flex Mufa Incarcare Lightning iPhone 12 Pro Max, 
 MS-107082022433;16;144.9;Cablu Flex Mufa Incarcare Lightning iPhone 12 Pro Max, Original Demontat, Albastru Pacific
 MS-107082141711;3;45.0;Cablu Flex Antena Semnal iPhone 14 Plus - Versiune SUA (US)
 MS-107082129004;100;276.9;Display iPhone 14 Plus, Soft OLED
-MS-107082130688;61;152.9;Baterie iPhone 15 Capacitate Marita, Compatibil
+MS-107082130688;41;152.9;Baterie iPhone 15 Capacitate Marita, Compatibil
 MS-107082130689;15;161.9;Baterie iPhone 15 Plus Capacitate Marita, Compatibil
 MS-107082130690;100;169.9;Baterie iPhone 15 Pro Capacitate Marita, Compatibil
 MS-107082130691;74;188.9;Baterie iPhone 15 Pro Max Capacitate Marita, Compatibil
@@ -7244,14 +7244,14 @@ MS-107082145049;5;352.9;Rama Mijloc Carcasa iPhone 15 Plus, Original Demontat Gr
 MS-107082145050;0;181.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Negru - Versiune EU
 MS-107082145051;22;181.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Albastru - Versiune EU
 MS-107082145052;25;181.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Verde - Versiune EU
-MS-107082145053;13;181.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Roz - Versiune EU
+MS-107082145053;12;181.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Roz - Versiune EU
 MS-107082145054;5;181.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Galben - Versiune EU
 MS-107082145055;1;220.9;Rama Mijloc Carcasa iPhone 15 Plus, Compatibil Plus, Negru - Versiune EU
 MS-107082145056;6;220.9;Rama Mijloc Carcasa iPhone 15 Plus, Compatibil Plus, Albastru - Versiune EU
 MS-107082145057;6;220.9;Rama Mijloc Carcasa iPhone 15 Plus, Compatibil Plus, Verde - Versiune EU
 MS-107082145058;1;220.9;Rama Mijloc Carcasa iPhone 15 Plus, Compatibil Plus, Roz - Versiune EU
 MS-107082145059;2;220.9;Rama Mijloc Carcasa iPhone 15 Plus, Compatibil Plus, Galben - Versiune EU
-MS-107082145060;21;163.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Negru - Versiune SUA (US)
+MS-107082145060;20;163.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Negru - Versiune SUA (US)
 MS-107082145061;5;163.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Albastru - Versiune SUA (US)
 MS-107082145062;5;163.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Verde - Versiune SUA (US)
 MS-107082145063;1;163.9;Rama Mijloc Carcasa iPhone 15, Compatibil Plus, Roz - Versiune SUA (US)
@@ -7485,7 +7485,7 @@ MS-107082171115;7;127.9;Cablu Flex Antena Bluetooth iPhone 16 Pro Max
 MS-107082171117;28;127.9;Motor Vibratii (Taptic Engine) iPhone 16 Pro Max
 MS-107082171118;5;411.9;Camera Frontala Selfie iPhone 16 Pro Max
 MS-107082171119;36;346.9;Camera Spate iPhone 16 Pro Max, Premium
-MS-107082171120;16;160.9;Difuzor Sonerie (Buzzer) iPhone 16 Pro Max
+MS-107082171120;15;160.9;Difuzor Sonerie (Buzzer) iPhone 16 Pro Max
 MS-107082171121;10;252.9;Cablu Flex Butoane Pornire / Volum iPhone 16 Pro Max
 MS-107082171122;13;183.9;Cablu Flex Butoane Pornire / Volum iPhone 16 Pro Max
 MS-107082171123;2;152.9;Difuzor Casca Apel iPhone 16 Pro Max
@@ -7515,7 +7515,7 @@ MS-107082289184;4;1216.9;Camera Spate iPhone 12 Mini, Original Apple
 MS-107182192499;48;367.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad A, Ultramarin
 MS-107182192491;15;49.9;Butoane Exterioare Pornire / Volum iPhone 14 / 14 Plus, Galben
 MS-107182192497;24;382.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad A, Negru
-MS-107182192494;97;307.9;Capac Spate (Sticla) iPhone 16 cu MagSafe, Original Demontat Grad A, Negru
+MS-107182192494;96;307.9;Capac Spate (Sticla) iPhone 16 cu MagSafe, Original Demontat Grad A, Negru
 MS-107182192498;55;367.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad A, Roz
 MS-107182192493;6;49.9;Cititor Card SIM Dual SIM iPhone 14 Pro / 14 Pro Max
 MS-107182192495;95;307.9;Capac Spate (Sticla) iPhone 16 cu MagSafe, Original Demontat Grad A, Roz
@@ -7638,7 +7638,7 @@ MS-107183123815;5;272.9;Capac Spate (Sticla) iPhone 15 Plus cu MagSafe, Original
 MS-107183123816;3;272.9;Capac Spate (Sticla) iPhone 15 Plus cu MagSafe, Original Demontat Grad B, Verde
 MS-107183123817;26;272.9;Capac Spate (Sticla) iPhone 15 Plus cu MagSafe, Original Demontat Grad B, Roz
 MS-107183123818;0;272.9;Capac Spate (Sticla) iPhone 15 Plus cu MagSafe, Original Demontat Grad B, Galben
-MS-107183123819;85;385.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Demontat Grad B, Titan Negru
+MS-107183123819;84;385.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Demontat Grad B, Titan Negru
 MS-107183123820;100;385.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Demontat Grad B, Titan Albastru
 MS-107183123821;100;410.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Demontat Grad B, Titan Natural
 MS-107183123822;84;385.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Demontat Grad B, Titan Alb
@@ -7724,7 +7724,7 @@ MS-107083546430;100;188.9;Display iPhone 15 Pro 120Hz, LCD Incell
 MS-107083546431;100;188.9;Display iPhone 14 Pro 120Hz, LCD Incell
 MS-107083546432;93;177.9;Display iPhone 13 Pro Max 120Hz, LCD Incell
 MS-107083546433;100;180.9;Display iPhone 13 Pro 120Hz, LCD Incell
-MS-107083546438;28;159.9;Cablu Flex Mufa Incarcare USB-C iPhone 16e / 17e, Premium, Negru
+MS-107083546438;27;159.9;Cablu Flex Mufa Incarcare USB-C iPhone 16e / 17e, Premium, Negru
 MS-107083546439;10;159.9;Cablu Flex Mufa Incarcare USB-C iPhone 16e / 17e, Premium, Alb
 MS-107083546440;31;119.9;Cablu Flex Mufa Incarcare USB-C iPhone 16, Compatibil Plus, Negru
 MS-107083546441;13;119.9;Cablu Flex Mufa Incarcare USB-C iPhone 16, Compatibil Plus, Alb
@@ -7739,7 +7739,7 @@ MS-107083546486;95;340.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Origina
 MS-107083546487;15;314.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad B, Alb
 MS-107083546488;35;314.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad B, Roz
 MS-107083546490;46;314.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad B, Ultramarin
-MS-107083546491;36;403.9;Capac Spate (Sticla) iPhone 16 Pro cu MagSafe, Original Demontat Grad B, Titan Negru
+MS-107083546491;35;403.9;Capac Spate (Sticla) iPhone 16 Pro cu MagSafe, Original Demontat Grad B, Titan Negru
 MS-107083546489;21;314.9;Capac Spate (Sticla) iPhone 16 Plus cu MagSafe, Original Demontat Grad B, Turcoaz
 MS-107083546492;39;403.9;Capac Spate (Sticla) iPhone 16 Pro cu MagSafe, Original Demontat Grad B, Titan Alb
 MS-107083546493;46;403.9;Capac Spate (Sticla) iPhone 16 Pro cu MagSafe, Original Demontat Grad B, Titan Natural
@@ -7768,19 +7768,19 @@ MS-107083546576;6;895.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original 
 MS-107083546577;20;895.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Apple, Titan Albastru - Versiune EU
 MS-107083546578;13;895.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Apple, Titan Negru - Versiune EU
 MS-107083546579;23;895.9;Capac Spate (Sticla) iPhone 15 Pro cu MagSafe, Original Apple, Titan Natural - Versiune EU
-MS-107082112126;65;251.9;Display iPhone 14 Pro Max, Hard OLED
+MS-107082112126;63;251.9;Display iPhone 14 Pro Max, Hard OLED
 MS-107082112127;26;252.9;Display iPhone 15 Pro Max, Hard OLED
 MS-107082112128;23;257.9;Display iPhone 14 Pro, Hard OLED
 MS-107082112129;100;254.9;Display iPhone 15 Pro, Hard OLED
 MS-107082112934;2;45.0;Cablu Flex Antena Semnal iPhone 15
 MS-107082112989;73;383.9;Capac Spate (Sticla) iPhone 16e, Original Demontat Grad A, Negru
-MS-107082112997;36;287.9;Display iPhone 16e / 17e, Soft OLED
+MS-107082112997;34;287.9;Display iPhone 16e / 17e, Soft OLED
 MS-107082113113;6;895.9;Capac Spate (Sticla) iPhone 16e cu MagSafe, Original Apple, Alb
 MS-107082113114;9;895.9;Capac Spate (Sticla) iPhone 16e cu MagSafe, Original Apple, Negru
 MS-107082113115;100;383.9;Baterie iPhone 16e, Original Apple
 MS-107082113116;2;983.9;Camera Spate iPhone 16e / 17e, Original Apple
 MS-107082113117;2;1128.9;Camera Frontala Selfie iPhone 16e, Original Apple
-MS-107082113118;16;1520.9;Display iPhone 16e, Original Apple
+MS-107082113118;15;1520.9;Display iPhone 16e, Original Apple
 MS-107082113123;2;120.9;Sertar SIM iPhone 16e, Alb
 MS-107082113122;0;120.9;Sertar SIM iPhone 16e, Negru
 MS-107082113188;14;45.0;Antena NFC si Incarcare Wireless iPhone 16 / 16 Plus
@@ -7809,7 +7809,7 @@ MS-107082113259;10;121.9;Cablu Flex Mufa Incarcare USB-C iPhone 16 Plus, Compati
 MS-107082113298;10;368.9;Rama Mijloc Carcasa iPhone 16e / 17e, Original Demontat Grad A, Negru - Versiune SUA (US)
 MS-107082113327;12;223.9;Camera Frontala Selfie iPhone 16e / 17e
 MS-107082113328;9;173.9;Difuzor Casca Apel iPhone 16e / 17e
-MS-107082113333;1;427.9;Rama Mijloc Carcasa iPhone 16, Original Demontat Grad A, Negru - Versiune EU
+MS-107082113333;0;427.9;Rama Mijloc Carcasa iPhone 16, Original Demontat Grad A, Negru - Versiune EU
 MS-107082113337;7;404.9;Rama Mijloc Carcasa iPhone 16, Original Demontat Grad A, Alb - Versiune EU
 MS-107082113336;7;404.9;Rama Mijloc Carcasa iPhone 16, Original Demontat Grad A, Ultramarin - Versiune EU
 MS-107082113335;3;404.9;Rama Mijloc Carcasa iPhone 16, Original Demontat Grad A, Turcoaz - Versiune EU
@@ -7826,7 +7826,7 @@ MS-107082113348;13;557.9;Rama Mijloc Carcasa iPhone 16 Pro Max, Original Demonta
 MS-107082113349;7;557.9;Rama Mijloc Carcasa iPhone 16 Pro Max, Original Demontat Grad A, Titan Natural - Versiune EU
 MS-107082113350;2;557.9;Rama Mijloc Carcasa iPhone 16 Pro Max, Original Demontat Grad A, Titan Alb - Versiune EU
 MS-107082113352;9;494.9;Rama Mijloc Carcasa iPhone 16e / 17e, Original Demontat Grad A, Alb - Versiune EU
-MS-107082113351;35;368.9;Rama Mijloc Carcasa iPhone 16e / 17e, Original Demontat Grad A, Negru - Versiune EU
+MS-107082113351;34;368.9;Rama Mijloc Carcasa iPhone 16e / 17e, Original Demontat Grad A, Negru - Versiune EU
 MS-107082113459;61;1918.9;Display iPhone 16 Pro, Original Service Pack
 MS-107082113474;100;45.0;Adeziv Display iPhone 13 (rezistent la apa)
 MS-107082113475;100;45.0;Adeziv Display iPhone 13 Pro (rezistent la apa)
@@ -8043,7 +8043,7 @@ MS-107282226363;9;236.9;Carcasa Spate Completa iPhone XR cu Mufa Incarcare, Orig
 MS-107282226378;4;267.9;Carcasa Spate Completa iPhone XS cu Mufa Incarcare, Original Demontat Grad A, Auriu
 MS-107282226319;3;284.9;Carcasa Spate Completa iPhone 8 Plus cu Mufa Incarcare, Original Demontat Grad A, Auriu
 MS-107282226323;0;248.9;Carcasa Spate Completa iPhone 8 Plus cu Mufa Incarcare, Original Demontat Grad B, Auriu
-MS-107282226325;1;254.9;Carcasa Spate Completa iPhone 8 Plus cu Mufa Incarcare, Original Demontat Grad B, Argintiu
+MS-107282226325;0;254.9;Carcasa Spate Completa iPhone 8 Plus cu Mufa Incarcare, Original Demontat Grad B, Argintiu
 MS-107282226383;1;237.9;Carcasa Spate Completa iPhone XS cu Mufa Incarcare, Original Demontat Grad B, Gri Spatial
 MS-107282226381;3;244.9;Carcasa Spate Completa iPhone XS cu Mufa Incarcare, Original Demontat Grad B, Auriu
 MS-107282226382;7;238.9;Carcasa Spate Completa iPhone XS cu Mufa Incarcare, Original Demontat Grad B, Argintiu
@@ -8213,7 +8213,7 @@ MS-107282226675;65;263.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Ori
 MS-107282226671;13;292.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad B, Rosu - Versiune SUA (US)
 MS-107282226611;29;399.9;Carcasa Spate Completa iPhone 12 Pro Max cu Mufa Incarcare, Original Demontat Grad C, Albastru Pacific - Versiune EU
 MS-107282226670;57;292.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad B, Roz - Versiune SUA (US)
-MS-107282226673;5;254.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad C, Albastru - Versiune SUA (US)
+MS-107282226673;4;254.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad C, Albastru - Versiune SUA (US)
 MS-107282226674;15;254.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad C, Verde - Versiune SUA (US)
 MS-107282226677;7;254.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad C, Rosu - Versiune SUA (US)
 MS-107282226672;33;292.9;Carcasa Spate Completa iPhone 13 cu Mufa Incarcare, Original Demontat Grad B, Alb (Starlight) - Versiune SUA (US)
@@ -8250,7 +8250,7 @@ MS-107282226760;34;396.9;Carcasa Spate Completa iPhone 13 Pro cu Mufa Incarcare,
 MS-107282226765;3;484.9;Carcasa Spate Completa iPhone 13 Pro cu Mufa Incarcare, Original Demontat Grad A, Grafit - Versiune SUA (US)
 MS-107282226759;10;396.9;Carcasa Spate Completa iPhone 13 Pro cu Mufa Incarcare, Original Demontat Grad C, Auriu - Versiune EU
 MS-107282226702;3;468.9;Carcasa Spate Completa iPhone 13 Mini cu Mufa Incarcare, Original Demontat Grad A, Alb (Starlight) - Versiune EU
-MS-107282226703;3;407.9;Carcasa Spate Completa iPhone 13 Mini cu Mufa Incarcare, Original Demontat Grad B, Albastru - Versiune EU
+MS-107282226703;2;407.9;Carcasa Spate Completa iPhone 13 Mini cu Mufa Incarcare, Original Demontat Grad B, Albastru - Versiune EU
 MS-107282226762;11;396.9;Carcasa Spate Completa iPhone 13 Pro cu Mufa Incarcare, Original Demontat Grad C, Argintiu - Versiune EU
 MS-107282226771;18;408.9;Carcasa Spate Completa iPhone 13 Pro cu Mufa Incarcare, Original Demontat Grad B, Albastru Sierra - Versiune SUA (US)
 MS-107282226704;0;387.9;Carcasa Spate Completa iPhone 13 Mini cu Mufa Incarcare, Original Demontat Grad B, Verde - Versiune EU
@@ -8298,7 +8298,7 @@ MS-107282226837;0;738.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, 
 MS-107282226844;14;544.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad C, Argintiu - Versiune EU
 MS-107282226841;14;590.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad B, Auriu - Versiune EU
 MS-107282226845;2;544.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad C, Auriu - Versiune EU
-MS-107282226840;17;590.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad B, Argintiu - Versiune EU
+MS-107282226840;16;590.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad B, Argintiu - Versiune EU
 MS-107282226843;0;544.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad C, Negru Spatial - Versiune EU
 MS-107282226842;27;590.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad B, Mov Inchis - Versiune EU
 MS-107282226847;0;738.9;Carcasa Spate Completa iPhone 14 Pro cu Mufa Incarcare, Original Demontat Grad A, Negru Spatial - Versiune SUA (US)
@@ -8455,7 +8455,7 @@ MS-107282227181;2;268.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Origina
 MS-107282227188;5;224.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad C, Albastru - Versiune SUA (US)
 MS-107282227232;2;235.9;Rama Mijloc Carcasa iPhone 15 Plus cu Mufa Incarcare, Original Demontat Grad C, Negru - Versiune SUA (US)
 MS-107282227190;5;224.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad C, Galben - Versiune SUA (US)
-MS-107282227187;7;224.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad C, Negru - Versiune SUA (US)
+MS-107282227187;6;224.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad C, Negru - Versiune SUA (US)
 MS-107282227179;6;268.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad A, Verde - Versiune SUA (US)
 MS-107282227189;4;224.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad C, Verde - Versiune SUA (US)
 MS-107282227180;5;268.9;Rama Mijloc Carcasa iPhone 15 cu Mufa Incarcare, Original Demontat Grad A, Galben - Versiune SUA (US)
@@ -8469,7 +8469,7 @@ MS-107282227249;13;395.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Or
 MS-107282227252;17;381.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad A, Titan Alb - Versiune EU
 MS-107282227251;13;381.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad A, Titan Natural - Versiune EU
 MS-107282227253;16;366.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad B, Titan Negru - Versiune EU
-MS-107282227250;3;381.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad A, Titan Albastru - Versiune EU
+MS-107282227250;2;381.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad A, Titan Albastru - Versiune EU
 MS-107282227207;5;407.9;Rama Mijloc Carcasa iPhone 15 Plus cu Mufa Incarcare, Original Demontat Grad A, Negru - Versiune EU
 MS-107282227256;12;350.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad B, Titan Alb - Versiune EU
 MS-107282227258;9;283.9;Rama Mijloc Carcasa iPhone 15 Pro cu Mufa Incarcare, Original Demontat Grad C, Titan Albastru - Versiune EU
@@ -8680,7 +8680,7 @@ MS-107082115634;20;219.9;Rama Mijloc Carcasa iPhone 14, Original Demontat Grad B
 MS-107082115681;5;204.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Verde - Versiune SUA (US)
 MS-107082115682;4;204.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Galben - Versiune SUA (US)
 MS-107082115685;29;265.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Albastru - Versiune EU
-MS-107082115684;38;292.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Negru - Versiune EU
+MS-107082115684;37;292.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Negru - Versiune EU
 MS-107082115619;2;542.9;Carcasa Spate Completa iPhone 14 Pro, Original Demontat Grad B, Mov Inchis - Versiune EU
 MS-107082115692;5;170.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad C, Galben - Versiune SUA (US)
 MS-107082115686;3;265.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Verde - Versiune EU
@@ -8853,8 +8853,8 @@ MS-107282228204;8;368.9;Capac Spate (Sticla) iPhone 16 Pro cu MagSafe, Original 
 MS-107282228208;38;406.9;Capac Spate (Sticla) iPhone 16 Pro Max cu MagSafe, Original Demontat Grad C, Titan Natural
 MS-107282228209;4;406.9;Capac Spate (Sticla) iPhone 16 Pro Max cu MagSafe, Original Demontat Grad C, Titan Alb
 MS-107282228203;3;368.9;Capac Spate (Sticla) iPhone 16 Pro cu MagSafe, Original Demontat Grad C, Titan Desert
-MS-107282228207;69;406.9;Capac Spate (Sticla) iPhone 16 Pro Max cu MagSafe, Original Demontat Grad C, Titan Desert
-MS-107282228212;36;288.9;Capac Spate (Sticla) iPhone 16e, Original Demontat Grad C, Negru
+MS-107282228207;68;406.9;Capac Spate (Sticla) iPhone 16 Pro Max cu MagSafe, Original Demontat Grad C, Titan Desert
+MS-107282228212;34;288.9;Capac Spate (Sticla) iPhone 16e, Original Demontat Grad C, Negru
 MS-107282228210;38;339.9;Capac Spate (Sticla) iPhone 16e, Original Demontat Grad B, Negru
 MS-107282228213;8;288.9;Capac Spate (Sticla) iPhone 16e, Original Demontat Grad C, Alb
 MS-107282228211;25;339.9;Capac Spate (Sticla) iPhone 16e, Original Demontat Grad B, Alb
@@ -9005,9 +9005,9 @@ MS-107182113872;13;45.0;Sertar Dual SIM iPhone 17, Lavanda
 MS-107182113875;25;47.9;Geam Camera Spate iPhone Air (Safir), Premium, Real Sapphire
 MS-107182113876;8;425.9;Camera Frontala Selfie iPhone Air
 MS-107182113927;22;201.9;Baterie iPhone 16 Plus, Original Demontat Grad C (sanatate 90-94%)
-MS-107182113930;31;246.9;Baterie iPhone 16 Pro, Original Demontat Grad C (sanatate 90-94%)
+MS-107182113930;30;246.9;Baterie iPhone 16 Pro, Original Demontat Grad C (sanatate 90-94%)
 MS-107182113877;0;175.9;Baterie iPhone 12 / 12 Pro, Original Demontat Grad A (sanatate 99-100%)
-MS-107182113929;24;288.9;Baterie iPhone 16 Pro, Original Demontat Grad B (sanatate 95-98%)
+MS-107182113929;21;288.9;Baterie iPhone 16 Pro, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113881;100;158.9;Baterie iPhone 12 Mini, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113931;100;312.9;Baterie iPhone 16 Pro Max, Original Demontat Grad A (sanatate 99-100%)
 MS-107182113882;25;127.9;Baterie iPhone 12 Mini, Original Demontat Grad C (sanatate 90-94%)
@@ -9032,7 +9032,7 @@ MS-107182113913;90;233.9;Baterie iPhone 15 Plus, Original Demontat Grad A (sanat
 MS-107182113914;100;183.9;Baterie iPhone 15 Plus, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113910;100;187.9;Baterie iPhone 15, Original Demontat Grad A (sanatate 99-100%)
 MS-107182113915;100;165.9;Baterie iPhone 15 Plus, Original Demontat Grad C (sanatate 90-94%)
-MS-107182113920;87;259.9;Baterie iPhone 15 Pro Max, Original Demontat Grad B (sanatate 95-98%)
+MS-107182113920;83;259.9;Baterie iPhone 15 Pro Max, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113919;100;322.9;Baterie iPhone 15 Pro Max, Original Demontat Grad A (sanatate 99-100%)
 MS-107182113916;100;342.9;Baterie iPhone 15 Pro, Original Demontat Grad A (sanatate 99-100%)
 MS-107182113918;100;182.9;Baterie iPhone 15 Pro, Original Demontat Grad C (sanatate 90-94%)
@@ -9042,13 +9042,13 @@ MS-107182113925;100;293.9;Baterie iPhone 16 Plus, Original Demontat Grad A (sana
 MS-107182113926;0;249.9;Baterie iPhone 16 Plus, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113961;15;179.9;Cablu Flex Mufa Incarcare USB-C iPhone 17, Premium, Negru
 MS-107182113962;7;179.9;Cablu Flex Mufa Incarcare USB-C iPhone 17, Premium, Albastru Ceata
-MS-107182113991;42;339.9;Display iPhone 16 Pro, Soft OLED
+MS-107182113991;41;339.9;Display iPhone 16 Pro, Soft OLED
 MS-107182114000;63;1923.9;Display iPhone 16 Pro Max, Original Demontat Grad A
 MS-107182114003;100;1415.9;Display iPhone 16 Pro, Original Demontat Grad A
 MS-107182114012;68;1525.9;Display iPhone 15 Pro Max, Original Demontat Grad A
 MS-107182114015;100;1389.9;Display iPhone 15 Pro, Original Demontat Grad A
 MS-107182114018;13;792.9;Display iPhone 15 Plus, Original Demontat Grad A
-MS-107182114024;69;1490.9;Display iPhone 14 Pro Max, Original Demontat Grad A
+MS-107182114024;67;1490.9;Display iPhone 14 Pro Max, Original Demontat Grad A
 MS-107182114027;100;957.9;Display iPhone 14 Pro, Original Demontat Grad A
 MS-107182114030;19;753.9;Display iPhone 14 Plus, Original Demontat Grad A
 MS-107182114033;100;508.9;Display iPhone 14, Original Demontat Grad A
@@ -9076,7 +9076,7 @@ MS-107182114078;11;1344.9;Carcasa Spate Completa iPhone 17 Pro Max cu Mufa Incar
 MS-107182114079;21;1252.9;Carcasa Spate Completa iPhone 17 Pro Max cu Mufa Incarcare, Original Demontat Grad A, Albastru Inchis - Versiune SUA (US)
 MS-107182114141;100;347.9;Display iPhone 17 Pro 120Hz, Soft OLED
 MS-107182114142;100;392.9;Display iPhone 17 Pro Max 120Hz, Soft OLED
-MS-107182114148;28;280.9;Baterie iPhone 17, Original Demontat Grad A (sanatate 99-100%)
+MS-107182114148;26;280.9;Baterie iPhone 17, Original Demontat Grad A (sanatate 99-100%)
 MS-107182114149;7;274.9;Cablu Flex Blitz (Lanterna) iPhone 17
 MS-107182114150;10;472.9;Camera Spate iPhone 17, Premium
 MS-107182114152;17;46.9;Motor Vibratii (Taptic Engine) iPhone 17
@@ -9162,7 +9162,7 @@ MS-107182117320;12;529.9;Rama Mijloc Carcasa iPhone 17 cu Mufa Incarcare, Origin
 MS-107182117328;100;353.9;Display iPhone 17 Pro Max 120Hz, Soft OLED
 MS-107182117424;100;389.9;Display iPhone Air 120Hz, Soft OLED
 MS-107182117425;100;359.9;Display iPhone 17 120Hz, Soft OLED
-MS-107182127466;67;158.9;Baterie iPhone 16e / 17e, Compatibil
+MS-107182127466;65;158.9;Baterie iPhone 16e / 17e, Compatibil
 MS-107182127500;12;415.9;Capac Spate (Sticla) iPhone 17 Pro cu MagSafe, Original Demontat Grad A, Argintiu
 MS-107182127501;17;415.9;Capac Spate (Sticla) iPhone 17 Pro cu MagSafe, Original Demontat Grad A, Portocaliu Cosmic
 MS-107182127502;38;415.9;Capac Spate (Sticla) iPhone 17 Pro cu MagSafe, Original Demontat Grad A, Albastru Inchis
@@ -9210,10 +9210,10 @@ MS-107182127819;92;201.9;Display iPhone 14, LCD Incell
 MS-107182127820;100;303.9;Display iPhone 14, Soft OLED
 MS-107182127821;52;214.9;Display iPhone 14 Plus, LCD Incell
 MS-107182127823;100;225.9;Display iPhone 14 Pro 120Hz, LCD Incell
-MS-107182127824;18;358.9;Display iPhone 14 Pro 120Hz, Soft OLED
+MS-107182127824;17;358.9;Display iPhone 14 Pro 120Hz, Soft OLED
 MS-107182127825;100;236.9;Display iPhone 14 Pro Max 120Hz, LCD Incell
 MS-107182127826;100;339.9;Display iPhone 14 Pro Max 120Hz, Soft OLED
-MS-107182127829;31;287.9;Display iPhone 15 Plus, LCD Incell
+MS-107182127829;30;287.9;Display iPhone 15 Plus, LCD Incell
 MS-107182127830;59;360.9;Display iPhone 15 Plus, Soft OLED
 MS-107182127831;76;313.9;Display iPhone 15 Pro 120Hz, LCD Incell
 MS-107182127833;100;336.9;Display iPhone 15 Pro Max 120Hz, LCD Incell
@@ -9258,7 +9258,7 @@ MS-107182128850;0;60.9;Sertar SIM iPhone 12 Pro, Albastru
 MS-107182128851;0;60.9;Sertar SIM iPhone 12, Verde
 MS-107182128914;49;220.9;Display iPhone 14, Hard OLED
 MS-107182129171;42;507.9;Capac Spate (Sticla) iPhone 17 cu MagSafe, Original Demontat Grad A, Alb
-MS-107182129172;84;507.9;Capac Spate (Sticla) iPhone 17 cu MagSafe, Original Demontat Grad A, Albastru Ceata
+MS-107182129172;83;507.9;Capac Spate (Sticla) iPhone 17 cu MagSafe, Original Demontat Grad A, Albastru Ceata
 MS-107182129270;1;45.0;Cablu Flex Blitz (Lanterna) iPhone 11
 MS-107182129282;61;222.9;Display iPhone 17 120Hz, LCD Incell
 MS-107182129283;3;646.9;Capac Spate (Sticla) iPhone 16 cu MagSafe, Original Service Pack, Ultramarin
@@ -9295,7 +9295,7 @@ MS-107182199728;49;410.9;Capac Spate (Sticla) iPhone 17 Pro Max cu MagSafe, Orig
 MS-107182199729;8;381.9;Capac Spate (Sticla) iPhone 17 Pro Max cu MagSafe, Original Demontat Grad C, Argintiu
 MS-107182199730;8;381.9;Capac Spate (Sticla) iPhone 17 Pro Max cu MagSafe, Original Demontat Grad C, Portocaliu Cosmic
 MS-107182199731;8;381.9;Capac Spate (Sticla) iPhone 17 Pro Max cu MagSafe, Original Demontat Grad C, Albastru Inchis
-MS-107182199732;8;747.9;Capac Spate (Sticla) iPhone Air cu MagSafe, Original Demontat Grad B, Albastru Cer
+MS-107182199732;7;747.9;Capac Spate (Sticla) iPhone Air cu MagSafe, Original Demontat Grad B, Albastru Cer
 MS-107182199733;29;800.9;Capac Spate (Sticla) iPhone Air cu MagSafe, Original Demontat Grad B, Negru Spatial
 MS-107182199735;14;694.9;Capac Spate (Sticla) iPhone Air cu MagSafe, Original Demontat Grad C, Negru Spatial
 MS-107182199734;4;695.9;Capac Spate (Sticla) iPhone Air cu MagSafe, Original Demontat Grad C, Albastru Cer
@@ -9305,7 +9305,7 @@ MS-107182199871;10;711.9;Rama Mijloc Carcasa iPhone 17 cu Mufa Incarcare, Origin
 MS-107182199873;18;711.9;Rama Mijloc Carcasa iPhone 17 cu Mufa Incarcare, Original Demontat Grad A, Albastru Ceata - Versiune EU
 MS-107182199875;7;711.9;Rama Mijloc Carcasa iPhone 17 cu Mufa Incarcare, Original Demontat Grad A, Lavanda - Versiune EU
 MS-107182199874;8;545.9;Rama Mijloc Carcasa iPhone 17 cu Mufa Incarcare, Original Demontat Grad A, Verde Salvie - Versiune EU
-MS-107182199877;51;1421.9;Carcasa Spate Completa iPhone 17 Pro cu Mufa Incarcare, Original Demontat Grad A, Argintiu - Versiune EU
+MS-107182199877;50;1421.9;Carcasa Spate Completa iPhone 17 Pro cu Mufa Incarcare, Original Demontat Grad A, Argintiu - Versiune EU
 MS-107182199876;32;1945.9;Carcasa Spate Completa iPhone 17 Pro Max cu Mufa Incarcare, Original Demontat Grad A, Portocaliu Cosmic - Versiune EU
 MS-107182199882;23;363.9;Baterie iPhone 17 Pro, Original Demontat Grad A (sanatate 99-100%) - Versiune EU
 MS-107182199997;0;894.9;Capac Spate (Sticla) iPhone 17 Pro Max cu MagSafe, Original Service Pack, Albastru Inchis
@@ -9562,7 +9562,7 @@ MS-107182923177;4;89.9;Camera Spate Ultra Wide iPhone 13 / 13 Mini
 MS-107182923178;13;117.9;Camera Spate Ultra Wide iPhone 13 Pro / 13 Pro Max
 MS-107182923179;9;113.9;Camera Spate Ultra Wide iPhone 14
 MS-107182923180;3;113.9;Camera Spate Ultra Wide iPhone 14 Plus
-MS-107182923183;4;112.9;Camera Spate Ultra Wide iPhone 15
+MS-107182923183;3;112.9;Camera Spate Ultra Wide iPhone 15
 MS-107182923184;3;129.9;Camera Spate Ultra Wide iPhone 15 Pro
 MS-107182923185;3;114.9;Camera Spate Ultra Wide iPhone 15 Plus
 MS-107182923186;3;115.9;Camera Spate Ultra Wide iPhone 15 Pro Max
@@ -9644,7 +9644,7 @@ MS-107082268818;6;136.9;Buton Camera Control iPhone 17, Verde Salvie
 MS-107082268819;5;129.9;Buton Camera Control iPhone 17, Albastru Ceata
 MS-107082268820;6;98.9;Buton Camera Control iPhone 17, Negru
 MS-107082268821;6;129.9;Buton Camera Control iPhone 17, Alb
-MS-107082268822;25;115.9;Buton Camera Control iPhone 16 / 16 Plus / 16 Pro si altele, Alb
+MS-107082268822;24;115.9;Buton Camera Control iPhone 16 / 16 Plus / 16 Pro si altele, Alb
 MS-107082268823;19;98.9;Buton Camera Control iPhone 16 / 16 Plus / 16 Pro si altele, Negru
 MS-107082268824;10;114.9;Buton Camera Control iPhone 16 Pro / 16 Pro Max, Titan Natural
 MS-107082268825;26;113.9;Buton Camera Control iPhone 16 Pro / 16 Pro Max, Titan Desert
@@ -9670,9 +9670,9 @@ MS-107082360254;52;462.9;Camera Spate iPhone 13 Pro / 13 Pro Max, Original Demon
 MS-107082360255;0;232.9;Camera Spate iPhone 14, Original Demontat
 MS-107082360256;45;380.9;Camera Spate iPhone 14 Pro, Original Demontat
 MS-107082360257;41;279.9;Camera Spate iPhone 14 Plus, Original Demontat
-MS-107082360258;54;215.9;Camera Spate iPhone 15, Original Demontat
+MS-107082360258;53;215.9;Camera Spate iPhone 15, Original Demontat
 MS-107082360259;0;388.9;Camera Spate iPhone 15 Pro, Original Demontat
-MS-107082360260;21;357.9;Camera Spate iPhone 15 Pro Max, Original Demontat
+MS-107082360260;20;357.9;Camera Spate iPhone 15 Pro Max, Original Demontat
 MS-107082360261;29;207.9;Camera Spate iPhone 15 Plus, Original Demontat
 MS-107082360262;31;381.9;Camera Spate iPhone 16 Pro, Original Demontat
 MS-107082360263;14;390.9;Camera Spate iPhone 16 Pro Max, Original Demontat
@@ -9686,7 +9686,7 @@ MS-11000000524;5;45.0;Adeziv Display iPhone 18 Pro (rezistent la apa)
 MS-11000000528;5;45.0;Adeziv Display iPhone 18 Pro Max (rezistent la apa)
 MS-11000000527;5;45.0;Adeziv Display iPhone 18 Pro Max (rezistent la apa)
 MS-11000000539;4;143.9;Cablu Flex Blitz (Lanterna) iPhone 18 Pro
-MS-11000000531;5;104.9;Adeziv Display iPhone 18 Pro Max (rezistent la apa)
+MS-11000000531;5;112.9;Adeziv Display iPhone 18 Pro Max (rezistent la apa)
 MS-11000000540;4;144.9;Cablu Flex Blitz (Lanterna) iPhone 18 Pro Max
 MS-11000000541;7;260.9;Antena NFC si Incarcare Wireless iPhone 18 Pro
 MS-11000000542;6;128.9;Cablu Flex Senzor Proximitate iPhone 18 Pro
@@ -9719,7 +9719,7 @@ MS-11000000601;8;957.9;Capac Spate (Sticla) iPhone 18 Pro cu MagSafe, Original A
 MS-11000000599;6;957.9;Capac Spate (Sticla) iPhone 18 Pro cu MagSafe, Original Apple, Argintiu
 MS-11000000598;6;957.9;Capac Spate (Sticla) iPhone 18 Pro cu MagSafe, Original Apple, Negru
 MS-11000000728;1;111.9;Geam Camera Spate iPhone 18 Pro / 18 Pro Max cu Rama, Premium, Negru
-MS-11000000729;23;111.9;Geam Camera Spate iPhone 18 Pro / 18 Pro Max cu Rama, Premium, Burgundy
+MS-11000000729;22;111.9;Geam Camera Spate iPhone 18 Pro / 18 Pro Max cu Rama, Premium, Burgundy
 MS-11000000730;1;111.9;Geam Camera Spate iPhone 18 Pro / 18 Pro Max cu Rama, Premium, Glacier
 MS-11000000731;2;111.9;Geam Camera Spate iPhone 18 Pro / 18 Pro Max cu Rama, Premium, Argintiu
 MS-11000000732;21;45.0;Sertar Dual SIM iPhone 18 Pro / 18 Pro Max, Negru
@@ -10858,7 +10858,7 @@ MS-107082546574;0;238.9;Display Motorola Moto G15 cu Rama, Original
 MS-107082546575;0;243.9;Display Motorola Moto G15 Power cu Rama, Original
 MS-107082546583;0;166.9;Baterie Motorola Moto G15 Power
 MS-107083546419;0;57.9;Cablu Antena Coaxial Motorola Razr 50 Ultra, Original
-MS-107083546610;14;160.9;Display Motorola Moto G05 cu Rama, Original Reconditionat
+MS-107083546610;13;160.9;Display Motorola Moto G05 cu Rama, Original Reconditionat
 MS-107083546611;6;163.9;Display Motorola Moto G15 cu Rama, Original Reconditionat
 MS-107083546612;20;148.9;Display Motorola Moto G15 fara Rama, Original Reconditionat
 MS-107083546613;11;147.9;Display Motorola Moto E15 fara Rama, Original Reconditionat
@@ -11283,7 +11283,7 @@ MS-107082114220;8;47.9;Placa Mufa Incarcare Xiaomi POCO M3, Compatibil Plus
 MS-107082113320;4;45.0;Cablu Flex Placa de Baza (Main Flex) Xiaomi Redmi Note 9 Pro
 MS-107082103720;10;63.9;Placa Mufa Incarcare Xiaomi Redmi 9T, Premium
 MS-107082115120;10;45.9;Placa Mufa Incarcare Xiaomi POCO M3 Pro 5G, Compatibil Plus
-MS-107082125422;14;61.9;Placa Mufa Incarcare Xiaomi Redmi Note 11
+MS-107082125422;13;61.9;Placa Mufa Incarcare Xiaomi Redmi Note 11
 MS-107082114020;8;45.0;Cablu Flex Placa de Baza (Main Flex) Xiaomi Redmi 9
 MS-107082114021;4;45.0;Cablu Flex Butoane Pornire si Volum Xiaomi Redmi 9
 MS-107082113720;1;96.9;Rama Mijloc Carcasa Xiaomi Redmi 10
@@ -11636,7 +11636,7 @@ MS-107082114003;20;113.9;Display Xiaomi Redmi 9 / POCO M2 fara Rama, OLED Plus
 MS-107082114303;13;126.9;Display Xiaomi Redmi Note 9 / Redmi 10 fara Rama, OLED Plus
 MS-107082090901;9;643.9;Display Xiaomi Redmi K60 / Redmi K60 Pro / Poco F5 Pro fara Rama, Original Recondiționat
 MS-107082090801;11;319.9;Display Xiaomi 13 Lite / Civi 2 fara Rama, Original Recondiționat
-MS-107082139402;31;292.9;Display Xiaomi Redmi Note 12 Pro 5G / Redmi Note 12 Pro Speed / POCO X5 Pro 5G cu Rama, Original Reconditionat
+MS-107082139402;30;292.9;Display Xiaomi Redmi Note 12 Pro 5G / Redmi Note 12 Pro Speed / POCO X5 Pro 5G cu Rama, Original Reconditionat
 MS-107082115330;21;112.9;Baterie Xiaomi POCO X3 / POCO X3 Pro / Redmi Note 10 Pro si altele
 MS-107082081387;2;49.9;Camera Spate Ultra Wide Xiaomi 11T
 MS-107082138303;2;674.9;Display Xiaomi 12S Ultra fara Rama, Original Recondiționat
@@ -11662,14 +11662,14 @@ MS-107082114004;17;127.9;Display Xiaomi Redmi 9 / POCO M2 cu Rama, OLED Plus
 MS-107082103704;17;137.9;Display Xiaomi Redmi Note 9 4G / Redmi 9T / POCO M3 si altele cu Rama, Original Reconditionat
 MS-107082133703;10;127.9;Display Xiaomi Redmi A1 / Redmi A1+ / Redmi A2 si altele cu Rama, OLED Plus
 MS-107082139206;17;128.9;Display Xiaomi Redmi 12C / Redmi 11A / POCO C55 cu Rama, OLED Plus
-MS-107082127204;20;146.9;Display Xiaomi Redmi 10C cu Rama, OLED Plus
+MS-107082127204;19;146.9;Display Xiaomi Redmi 10C cu Rama, OLED Plus
 MS-107085003340;16;114.9;Baterie Xiaomi Mi 11
 MS-107085003342;11;130.9;Baterie Xiaomi 12 Pro / 12S Pro
 MS-107085003341;5;130.9;Baterie Xiaomi 12 / 12X / 12S
 MS-107085003345;15;105.9;Baterie Xiaomi POCO M2 / POCO M2 Pro / Redmi A1 si altele
 MS-107085003343;24;125.9;Baterie Xiaomi 13
 MS-107085003344;6;143.9;Baterie Xiaomi 13 Pro
-MS-107082081701;79;117.9;Display Xiaomi Redmi 13C / POCO C65 fara Rama, Original Reconditionat
+MS-107082081701;78;117.9;Display Xiaomi Redmi 13C / POCO C65 fara Rama, Original Reconditionat
 MS-107082081702;63;140.9;Display Xiaomi Redmi 13C / POCO C65 cu Rama, Original Reconditionat
 MS-107082131122;22;218.9;Display Xiaomi Redmi Note 13 5G / Redmi Note 13 fara Rama, Original Reconditionat
 MS-107082131123;10;286.9;Display Xiaomi Redmi Note 13 5G cu Rama, Original Reconditionat, Negru
@@ -11698,7 +11698,7 @@ MS-107082139443;2;90.9;Senzor Amprenta cu Cablu Flex Xiaomi Redmi Note 12 Pro Pl
 MS-107082139902;0;286.9;Display Xiaomi 13T / 13T Pro / Redmi K60 Ultra fara Rama, Original Recondiționat
 MS-107082081720;5;90.9;Placa Mufa Incarcare Xiaomi Redmi 13C
 MS-107082139220;7;64.9;Placa Mufa Incarcare Xiaomi Redmi 12C
-MS-107082133720;5;90.9;Placa Mufa Incarcare Xiaomi Redmi A1 cu Mufa Jack
+MS-107082133720;3;90.9;Placa Mufa Incarcare Xiaomi Redmi A1 cu Mufa Jack
 MS-107082114131;17;45.0;Geam Camera Spate Xiaomi Redmi 9A
 MS-107082141601;20;130.9;Display Xiaomi Redmi A3 / Redmi A3x / POCO C61 fara Rama, Original Reconditionat
 MS-107082141602;62;132.9;Display Xiaomi Redmi A3 / Redmi A3x / POCO C61 cu Rama, Original Reconditionat
@@ -12281,7 +12281,7 @@ MS-107282225994;6;173.9;Display Xiaomi Redmi 15C / POCO C85 cu Rama, Original Re
 MS-107282226231;44;118.9;Baterie Xiaomi Redmi Note 9 Pro / Redmi Note 10 Pro
 MS-107282226259;20;243.9;Display Xiaomi Redmi Note 10 Pro cu Rama, OLED Plus
 MS-107282226260;100;229.9;Display Xiaomi Redmi Note 11 Pro / Redmi Note 11 Pro 5G / POCO X4 Pro 5G si altele cu Rama, OLED Plus
-MS-107282226261;35;259.9;Display Xiaomi Redmi Note 13 cu Rama, OLED Plus, Midnight Black
+MS-107282226261;34;259.9;Display Xiaomi Redmi Note 13 cu Rama, OLED Plus, Midnight Black
 MS-107282226262;4;270.9;Display Xiaomi Redmi Note 13 cu Rama, OLED Plus, Mint Green
 MS-107282226263;6;254.9;Display Xiaomi Redmi Note 13 cu Rama, OLED Plus, Albastru Gheata
 MS-107282226264;3;246.9;Display Xiaomi Redmi Note 13 cu Rama, OLED Plus, Ocean Sunset
@@ -12310,8 +12310,8 @@ MS-107182117342;0;114.9;Baterie Xiaomi Redmi Note 10 / Redmi 10
 MS-107182117344;7;153.9;Baterie Xiaomi Redmi Note 11 Pro Plus 5G
 MS-107182117345;4;112.9;Baterie Xiaomi POCO M4 Pro 5G / Redmi Note 11 5G / Redmi Note 11S 5G si altele
 MS-107182117346;14;101.9;Baterie Xiaomi Redmi Note 12
-MS-107182117347;9;102.9;Baterie Xiaomi POCO X5 / Redmi Note 12 5G
-MS-107182117423;9;124.9;Baterie Xiaomi POCO X4 Pro 5G / Redmi Note 11 Pro 5G / Redmi Note 12 Pro 4G si altele
+MS-107182117347;8;102.9;Baterie Xiaomi POCO X5 / Redmi Note 12 5G
+MS-107182117423;8;124.9;Baterie Xiaomi POCO X4 Pro 5G / Redmi Note 11 Pro 5G / Redmi Note 12 Pro 4G si altele
 MS-107182117422;9;138.9;Baterie Xiaomi Redmi Note 12 Pro Plus 5G
 MS-107182117352;3;124.9;Baterie Xiaomi POCO X4 GT / Redmi Note 11T Pro / Redmi Note 12T Pro
 MS-107182117353;11;124.9;Baterie Xiaomi POCO X6 / Redmi Note 13 Pro 5G
@@ -12355,7 +12355,7 @@ MS-107182127764;9;531.9;Display Xiaomi 17 / 17 Pro fara Rama, Original Reconditi
 MS-107182127765;2;1150.9;Display Xiaomi 17 Pro Max fara Rama, Original Reconditionat
 MS-107182127802;6;535.9;Display Xiaomi 15T Pro fara Rama, Original Reconditionat
 MS-107182127803;5;253.9;Display Xiaomi Redmi 10X / Redmi 10X 5G / Mi 10 Lite fara Rama, Original Reconditionat
-MS-107182128004;6;542.9;Display Xiaomi 15 Ultra cu Rama, Original Reconditionat, Alb
+MS-107182128004;5;542.9;Display Xiaomi 15 Ultra cu Rama, Original Reconditionat, Alb
 MS-107182128005;4;549.9;Display Xiaomi 15 cu Rama, Original Reconditionat, Alb
 MS-107182128006;4;549.9;Display Xiaomi 15 cu Rama, Original Reconditionat, Verde
 MS-107182128007;2;549.9;Display Xiaomi 15 cu Rama, Original Reconditionat, Liquid Silver
@@ -12369,7 +12369,7 @@ MS-107182128013;12;252.9;Display Xiaomi 14T cu Rama, Original Reconditionat, Tit
 MS-107182128014;10;253.9;Display Xiaomi 14T cu Rama, Original Reconditionat, Titanium Blue
 MS-107182128015;6;252.9;Display Xiaomi 14T cu Rama, Original Reconditionat, Lemon Green
 MS-107182128018;15;469.9;Display Xiaomi 14 cu Rama, Original Reconditionat, Negru
-MS-107182128017;10;967.9;Display Xiaomi 14 Ultra cu Rama, Original Reconditionat, Negru
+MS-107182128017;9;967.9;Display Xiaomi 14 Ultra cu Rama, Original Reconditionat, Negru
 MS-107182128021;30;335.9;Display Xiaomi 13T / 13T Pro / Redmi K60 Ultra cu Rama, Original Recondiționat, Negru
 MS-107182128019;7;477.9;Display Xiaomi 14 cu Rama, Original Reconditionat, Alb
 MS-107182128020;5;459.9;Display Xiaomi 14 cu Rama, Original Reconditionat, Jade Green
@@ -12382,7 +12382,7 @@ MS-107182128027;5;469.9;Display Xiaomi 13 cu Rama, Original Reconditionat, Flora
 MS-107182128028;6;478.9;Display Xiaomi 13 cu Rama, Original Reconditionat, Negru
 MS-107182128029;28;379.9;Display Xiaomi 12T / 12T Pro / Redmi K50 Ultra cu Rama, Original Recondiționat
 MS-107182128032;11;347.9;Display Xiaomi 12 / 12X / 12S cu Rama, Original Recondiționat, Gri
-MS-107182128030;17;363.9;Display Xiaomi 12T / 12T Pro / Redmi K50 Ultra cu Rama, Original Recondiționat, Albastru
+MS-107182128030;16;363.9;Display Xiaomi 12T / 12T Pro / Redmi K50 Ultra cu Rama, Original Recondiționat, Albastru
 MS-107182128031;4;382.9;Display Xiaomi 12T / 12T Pro / Redmi K50 Ultra cu Rama, Original Recondiționat, Argintiu
 MS-107182128033;13;366.9;Display Xiaomi 12 / 12X / 12S cu Rama, Original Recondiționat, Albastru
 MS-107182128034;3;366.9;Display Xiaomi 12 / 12X / 12S cu Rama, Original Recondiționat, Mov
@@ -12804,7 +12804,7 @@ MS-107082137701;5;337.9;Display Honor 70 fara Rama, Original Reconditionat
 MS-107082137601;5;261.9;Display Honor 60 fara Rama, Original Reconditionat
 MS-107082109153;16;131.9;Display Honor X6 / X8 5G / 70 Lite 5G fara Rama, OLED Plus
 MS-107082109154;13;207.9;Display Honor X8a / X50i / 90 Lite fara Rama, Original Reconditionat
-MS-107082134810;26;156.9;Display Honor X6 / X8 5G / 70 Lite 5G cu Rama, OLED Plus
+MS-107082134810;25;156.9;Display Honor X6 / X8 5G / 70 Lite 5G cu Rama, OLED Plus
 MS-107082134811;31;240.9;Display Honor X8a / X50i / 90 Lite cu Rama, Original Reconditionat, Midnight Black
 MS-107082137714;12;155.9;Display Honor X7a cu Rama, Original Reconditionat
 MS-107082137713;7;139.9;Display Honor X7a fara Rama, Original Reconditionat
@@ -12970,7 +12970,7 @@ MS-107183138839;11;139.9;Display Honor X7c / 200 Smart fara Rama, Original Recon
 MS-107183138840;27;164.9;Display Honor X7c / 200 Smart cu Rama, Original Reconditionat
 MS-107382227949;19;893.9;Display Exterior (Cover Screen) Honor Magic V3 fara Rama, Original Reconditionat
 MS-107182113847;10;2454.9;Display Interior (Principal) Honor Magic V3 cu Rama, Original Reconditionat, Negru
-MS-107182113968;71;263.9;Display Honor X9c / X60 Pro / Magic7 Lite fara Rama, Original Reconditionat
+MS-107182113968;70;263.9;Display Honor X9c / X60 Pro / Magic7 Lite fara Rama, Original Reconditionat
 MS-107182114245;5;306.9;Display Honor Magic4 fara Rama, Original Reconditionat
 MS-107182114246;15;397.9;Display Honor Magic4 Pro / Magic4 fara Rama, Original Reconditionat
 MS-107182114247;3;289.9;Display Honor Magic5 fara Rama, Original Reconditionat
@@ -13426,7 +13426,7 @@ MS-107085001465;11;123.9;Capac Spate Google Pixel 8 Pro, Bay
 MS-107085001467;6;228.9;Rama Mijloc Carcasa Google Pixel 8 Pro, Bay
 MS-107082130806;58;576.9;Display Google Pixel 8 cu Rama, Original Reconditionat
 MS-107082130807;10;743.9;Display Exterior (Cover Screen) Google Pixel Fold fara Rama, Original Reconditionat
-MS-107082104306;31;489.9;Display Google Pixel 6 cu Rama, Original Reconditionat
+MS-107082104306;30;489.9;Display Google Pixel 6 cu Rama, Original Reconditionat
 MS-107082130805;20;887.9;Display Google Pixel 8 Pro cu Rama, Original Reconditionat
 MS-107082130808;29;455.9;Display Google Pixel 8 Pro fara Rama, OLED Plus
 MS-109082004984;2;153.9;Camera Spate Google Pixel Fold
@@ -13520,7 +13520,7 @@ MS-107082050641;2;691.9;Display Google Pixel 7a cu Rama, Original Reconditionat,
 MS-107082133046;23;45.0;Microfon Google Pixel 7
 MS-107082145089;5;143.9;Camera Spate Wide & Ultra Wide Google Pixel 8
 MS-107082145202;48;483.9;Display Google Pixel 9 cu Rama, Original Reconditionat
-MS-107082145203;93;418.9;Display Google Pixel 9 Pro cu Rama, Original Reconditionat
+MS-107082145203;92;418.9;Display Google Pixel 9 Pro cu Rama, Original Reconditionat
 MS-107082145204;0;1051.9;Display Google Pixel 9 Pro XL cu Rama, Original Reconditionat
 MS-107082142523;1;45.0;Antena NFC si Incarcare Wireless Google Pixel Fold
 MS-107082142522;5;49.9;Antena NFC si Incarcare Wireless Google Pixel Fold
@@ -13604,7 +13604,7 @@ MS-107082546490;0;485.9;Rama Mijloc Carcasa Google Pixel 9a, Porcelain
 MS-107082546491;0;475.9;Rama Mijloc Carcasa Google Pixel 9a, Iris
 MS-107082546492;0;454.9;Rama Mijloc Carcasa Google Pixel 9a, Peony
 MS-107082546495;2;102.9;Difuzor Casca Apel Google Pixel 9a
-MS-107082546496;2;235.9;Baterie Google Pixel 9a
+MS-107082546496;1;235.9;Baterie Google Pixel 9a
 MS-107082546497;2;45.0;Adeziv Capac Spate Google Pixel 9a
 MS-107083546541;4;151.9;Baterie Google Pixel 9 Pro Fold
 MS-107083546542;2;150.9;Baterie Secundara Google Pixel 9 Pro Fold
@@ -13687,12 +13687,12 @@ MS-107082059173;0;355.9;Motor Vibratii Google Pixel 10 Pro Fold
 MS-107082059170;0;24.9;Suport Sertar SIM Google Pixel 10 Pro Fold, Jade
 MS-107082059177;0;60.9;Adeziv Display Google Pixel 10 Pro Fold
 MS-107182113489;8;57.9;Adeziv Display Google Pixel 9 Pro Fold
-MS-107182113844;12;551.9;Display Google Pixel 10 cu Rama, Original Reconditionat
+MS-107182113844;11;551.9;Display Google Pixel 10 cu Rama, Original Reconditionat
 MS-107182113845;11;550.9;Display Google Pixel 10 Pro cu Rama, Original Reconditionat
 MS-107182113846;4;996.9;Display Google Pixel 10 Pro XL cu Rama, Original Reconditionat
 MS-107182114120;0;338.9;Placa Mufa Incarcare Google Pixel 9 Pro
 MS-107182114127;3;284.9;Placa Mufa Incarcare Google Pixel 10 Pro XL, Original
-MS-107182114128;11;64.9;Capac Spate Google Pixel 10 Pro, Original
+MS-107182114128;10;64.9;Capac Spate Google Pixel 10 Pro, Original
 MS-107182114234;13;176.9;Placa Mufa Incarcare Google Pixel 9 Pro
 MS-107182116524;8;45.0;Geam Camera Spate Google Pixel 9 Pro Fold
 MS-107182118961;0;342.9;Camera Spate Google Pixel 9, Original
@@ -14093,7 +14093,7 @@ MS-107082013210;28;217.9;Capac Spate Samsung Galaxy S9 Plus cu Geam Camera, Orig
 MS-107082013212;15;228.9;Capac Spate Samsung Galaxy S9 cu Geam Camera, Original Service Pack, Titanium Gray
 MS-107082113433;1;45.0;Rama Mijloc Carcasa Samsung Galaxy S9 Plus, Original Service Pack
 MS-107082113874;7;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S9 / S9 Plus, Burgundy
-MS-107082113534;18;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S9 / S9 Plus, Midnight Black
+MS-107082113534;17;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S9 / S9 Plus, Midnight Black
 MS-107082113535;5;45.0;Butoane Exterioare Pornire si Volum Samsung Galaxy S9 / S9 Plus, Lilac Purple
 MS-107182128853;5;366.9;Display Samsung Galaxy S9 cu Rama, OLED Plus, Sunrise Gold
 MS-107182128854;2;366.9;Display Samsung Galaxy S9 cu Rama, OLED Plus, Titanium Gray
@@ -14394,7 +14394,7 @@ MS-107082008124;100;90.9;Baterie Apple Watch SE 40mm
 MS-107082008129;6;45.0;Cablu Flex Display Apple Watch SE 40mm
 MS-107082105121;6;46.9;Cablu Flex Display Apple Watch Series 7 41mm
 MS-107082104822;26;45.9;Cablu Flex Display Apple Watch Series 7 45mm
-MS-107082008424;23;114.9;Baterie Apple Watch Series 6 40mm
+MS-107082008424;22;114.9;Baterie Apple Watch Series 6 40mm
 MS-107082105122;23;138.9;Baterie Apple Watch Series 7 41mm
 MS-107082024620;3;45.9;Cablu Flex Display Apple Watch SE 44mm
 MS-107082134301;9;718.9;Display Apple Watch Series 8 45mm, Premium
@@ -14423,7 +14423,7 @@ MS-107082091232;1;745.9;Display Apple Watch Ultra 49mm, Original Demontat Grad A
 MS-107082091231;2;1126.9;Display Apple Watch Ultra 49mm, Original Demontat Grad A/B
 MS-107082008105;100;409.9;Display Apple Watch SE 2 44mm, Premium
 MS-107082008104;32;347.9;Display Apple Watch SE 2 40mm, Premium
-MS-107082091235;5;306.9;Baterie Apple Watch Ultra 49mm
+MS-107082091235;4;306.9;Baterie Apple Watch Ultra 49mm
 MS-107082131220;0;183.9;Baterie Apple Watch Series 9 41mm
 MS-107082131221;23;185.9;Baterie Apple Watch Series 9 45mm
 MS-107082131201;13;472.9;Display Apple Watch Series 9 41mm, Premium
@@ -14559,7 +14559,7 @@ MS-107082120001;0;127.9;Display Oppo F11 / A9 / A9X fara Rama, Original Recondi�
 MS-107082120101;13;148.9;Display Oppo A15 / A15S cu Rama, Original Recondiționat
 MS-107082119801;3;136.9;Display Oppo F9 / F9 Pro / A7X fara Rama, Original Recondiționat
 MS-107082119901;6;147.9;Display Oppo F7 / A3 fara Rama, Original Recondiționat
-MS-107082121001;5;141.9;Display Oppo A54s / A16 / A16S fara Rama, Original Recondiționat
+MS-107082121001;4;141.9;Display Oppo A54s / A16 / A16S fara Rama, Original Recondiționat
 MS-107082120901;5;315.9;Display Oppo Reno 2 Z / Reno 2 F / K3 fara Rama, OLED Plus
 MS-107082121401;12;142.9;Display Oppo A32 / A33 / A53 si altele fara Rama, Original Recondiționat
 MS-107082121002;35;153.9;Display Oppo A54s / A16 cu Rama, Original Recondiționat
@@ -14573,7 +14573,7 @@ MS-107082115903;2;1504.9;Display Oppo Find X3 cu Rama, Original Recondiționat, 
 MS-107082120920;4;508.9;Display Oppo Reno 2 Z / Reno 2 F / K3 fara Rama, Original Recondiționat
 MS-107082116603;2;1066.9;Display Oppo Find X2 cu Rama, Original Recondiționat, Ocean
 MS-107082125201;7;508.9;Display Oppo F17 Pro / Reno 4 / Reno 4 Lite si altele fara Rama, Original Recondiționat
-MS-107082117310;19;137.9;Display Oppo A57 4G / A57 E / A57 S si altele fara Rama, Original Recondiționat
+MS-107082117310;18;137.9;Display Oppo A57 4G / A57 E / A57 S si altele fara Rama, Original Recondiționat
 MS-107082117313;15;143.9;Display Oppo A36 / A76 fara Rama, Original Recondiționat
 MS-107082117312;4;132.9;Display Oppo A7 / A5s / A12 fara Rama, Original Recondiționat – compatibil si Realme 3 / 3i
 MS-107082117315;9;162.9;Display Oppo A36 / A76 cu Rama, Original Recondiționat
@@ -14596,7 +14596,7 @@ MS-107082143201;32;171.9;Display Oppo A60 cu Rama, Original Recondiționat
 MS-107082112503;19;162.9;Display Oppo A38 cu Rama, Original Recondiționat
 MS-107082143202;13;171.9;Display Oppo A60 fara Rama, Original Recondiționat
 MS-107082117304;20;143.9;Display Oppo A38 4G fara Rama, Original Recondiționat
-MS-107082117305;31;144.9;Display Oppo A1 / A98 / F23 fara Rama, Original Recondiționat
+MS-107082117305;30;144.9;Display Oppo A1 / A98 / F23 fara Rama, Original Recondiționat
 MS-107182136236;5;879.9;Display Exterior (Cover Screen) Oppo Find N3 fara Rama, Original Recondiționat – compatibil si OnePlus Open 5G
 MS-107282225753;18;484.9;Display Oppo Find X3 Lite cu Rama, Original Recondiționat
 MS-107182114250;5;391.9;Display Oppo Reno 11 / Reno 11 Pro fara Rama, Original Recondiționat
@@ -14995,7 +14995,7 @@ MS-107182200525;9;45.0;Suport Sertar Dual SIM Samsung Galaxy A7 (2018), Albastru
 MS-107182200529;5;45.0;Adeziv Baterie Samsung Galaxy A50
 MS-107183202222;23;221.9;Display Samsung Galaxy A36 5G cu Rama, OLED Plus, Negru
 MS-107183202228;9;238.9;Display Samsung Galaxy A35 5G cu Rama, OLED Plus, Lila
-MS-107183202229;15;238.9;Display Samsung Galaxy A35 5G cu Rama, OLED Plus, Bleumarin
+MS-107183202229;14;238.9;Display Samsung Galaxy A35 5G cu Rama, OLED Plus, Bleumarin
 MS-107183232333;2;103.9;Capac Spate Samsung Galaxy A03S, Original Service Pack, Negru
 MS-107182228139;9;304.9;Display Samsung Galaxy A17 5G fara Rama, Original Recondiționat
 MS-11000000582;0;465.9;Display Samsung Galaxy A37 5G cu Rama, Original Service Pack, Alb
@@ -15062,7 +15062,7 @@ MS-107082104787;3;263.9;Carcasa Spate Completa iPhone 12 Mini, Original Demontat
 MS-107085005886;0;475.9;Carcasa Spate Completa iPhone 12 Pro Max, Original Demontat Grad A, Argintiu - Versiune EU
 MS-107082052190;0;750.9;Display iPhone 14, Original Service Pack
 MS-107085004371;93;165.9;Rama Mijloc Carcasa iPhone 14, Compatibil Plus, Negru (Midnight) - Versiune EU
-MS-107082130643;4;309.9;Capac Spate (Sticla) iPhone 15 Plus cu MagSafe, Original Demontat Grad A, Albastru
+MS-107082130643;3;309.9;Capac Spate (Sticla) iPhone 15 Plus cu MagSafe, Original Demontat Grad A, Albastru
 MS-107082139078;2;97.9;Camera Spate iPhone 14 / 14 Plus / 15 si altele
 MS-107082289130;19;276.9;Baterie iPhone SE (2022), Original Apple
 MS-107082289142;100;383.9;Baterie iPhone 15 Pro Max, Original Apple
@@ -15227,7 +15227,7 @@ MS-107182127836;0;376.9;Display iPhone 16e / 17e, Soft OLED
 MS-107182114132;0;283.9;Placa Mufa Incarcare Google Pixel 10 Pro, Original
 MS-107082138621;5;113.9;Baterie Realme C67 5G / Narzo 50 – compatibil si OnePlus Nord N300 5G / OPPO A97 / A78 5G
 MS-109082004405;32;45.0;Capace Joystick (Thumbstick) Nintendo Switch OLED, Rosu
-MS-109082004437;96;111.9;Baterie Nintendo Switch OLED, -01
+MS-109082004437;94;111.9;Baterie Nintendo Switch OLED, -01
 MS-109082004431;31;45.0;Sina Joy-Con cu Flex Nintendo Switch OLED, Left
 MS-109082004432;34;45.0;Sina Joy-Con cu Flex Nintendo Switch OLED, Right
 MS-109082004406;100;45.0;Capace Joystick (Thumbstick) Nintendo Switch OLED, Negru (Black)
@@ -15303,15 +15303,15 @@ MS-11000000180;34;181.9;Joystick Analog 3D Nintendo Switch OLED, Magnetic (10 Pa
 MS-31000000427;0;100.9;Baterie PlayStation 5
 MS-107082169005;10;516.9;Display OLED Steam Deck, Original Recondiționat (2023) - 9005
 MS-107082169004;4;495.9;Display OLED Steam Deck, Original Recondiționat (2023) - 9004
-MS-107082169001;6;216.9;Display LCD Steam Deck, Original Recondiționat (2022) - 9001
-MS-107082169002;4;212.9;Display LCD Steam Deck, Original Recondiționat (2022) - 9002
+MS-107082169001;5;216.9;Display LCD Steam Deck, Original Recondiționat (2022) - 9001
+MS-107082169002;3;212.9;Display LCD Steam Deck, Original Recondiționat (2022) - 9002
 MS-107182136419;5;257.9;Display LCD Steam Deck, Original Recondiționat (2022) - 6419
 MS-107183138471;10;60.9;Joystick Analog 3D Asus ROG Ally, RC71L - 8471
 MS-107183138472;5;65.9;Joystick Analog 3D Asus ROG Ally, RC71L - 8472
 MS-107082121221;7;848.9;Display LCD Meta Quest 2
 MS-107082121220;4;296.9;Lentile Meta Quest 2
 MS-107082121222;4;159.9;Camera Meta Quest 2, Set 4 buc
-MS-107082121226;21;168.9;Baterie Meta Quest 2
+MS-107082121226;20;168.9;Baterie Meta Quest 2
 MS-107082121231;4;100.9;Cablu Flex / Placa Meta Quest 2, Set 2 buc (2 Piece Set) - 1231
 MS-107082121228;5;139.9;Camera Meta Quest 2
 MS-107082121237;3;238.9;Mufa de Incarcare USB-C Meta Quest 2
@@ -15347,7 +15347,7 @@ MS-107282225397;2;154.9;Cablu Flex / Placa Meta Quest 3S, Set 2 buc (2 Piece Set
 MS-107282225387;23;59.9;Joystick Analog 3D Meta Quest 3S
 MS-107282225627;5;338.9;Mufa de Incarcare USB-C Meta Quest 3
 MS-109082005005;100;45.0;Joystick Analog 3D PlayStation 5 - 5005
-MS-109082006703;81;45.0;Port HDMI PlayStation 5 Pro, Premium
+MS-109082006703;78;45.0;Port HDMI PlayStation 5 Pro, Premium
 MS-109082006705;100;45.0;Mufa de Incarcare USB-C Controller PS5 DualSense
 MS-109082006713;56;306.9;Laser Unitate Optica PlayStation 5 (KES-497A KES-497AAA)
 MS-109082006712;14;137.9;Ventilator Racire PlayStation 5, 23 Blades, 2.15a
@@ -15365,11 +15365,11 @@ MS-109082006734;6;47.9;Cablu de Alimentare AC PlayStation 5
 MS-109082006735;100;97.9;Joystick Analog 3D PlayStation 5, 10 Pack
 MS-109082006738;62;60.9;Butoane PlayStation 5, Set 16 buc, Midnight Black
 MS-109082006744;100;283.9;Sursa de Alimentare PlayStation 5
-MS-109082006771;27;45.9;Capace Joystick (Thumbstick) PlayStation 5, Set 8 buc
-MS-109082006772;54;407.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1015A / 1000 Series) - 6772
+MS-109082006771;26;45.9;Capace Joystick (Thumbstick) PlayStation 5, Set 8 buc
+MS-109082006772;53;407.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1015A / 1000 Series) - 6772
 MS-109082006774;100;149.9;Capace Joystick (Thumbstick) PlayStation 5, Negru
 MS-109082006776;2;45.0;Joystick Analog 3D PlayStation 5 - 6776
-MS-109082006778;83;356.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1115A / 1100 Series) - 6778
+MS-109082006778;82;356.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1115A / 1100 Series) - 6778
 MS-109082006779;28;379.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1215A / 1200 Series) - 6779
 MS-109082006781;28;45.0;Ventilator Racire PlayStation 5
 MS-107082123188;3;300.9;Capace Carcasa (Faceplate) PlayStation 5, Top & Bottom (1000 / 1100 / 1200) - 3188
@@ -15377,10 +15377,10 @@ MS-107082123198;17;260.9;Capace Carcasa (Faceplate) PlayStation 5, Top & Bottom 
 MS-109082006786;81;90.9;Baterie PlayStation 5 (LIP1708)
 MS-109082006788;100;45.0;Joystick Analog 3D PlayStation 5 - 6788
 MS-109082006790;100;45.0;Flex Microfon PlayStation 5, Set 2 buc, V2 / V3
-MS-109082006792;73;267.9;Sursa de Alimentare PlayStation 5 Slim
+MS-109082006792;72;267.9;Sursa de Alimentare PlayStation 5 Slim
 MS-107085006020;2;173.9;Carcasa PlayStation 5 Slim, Set 2 buc, Albastru
 MS-107085006021;3;148.9;Carcasa PlayStation 5 Slim, Set 2 buc, Rose Red
-MS-107085006022;2;233.9;Carcasa PlayStation 5 Slim, Set 2 buc, Negru
+MS-107085006022;1;233.9;Carcasa PlayStation 5 Slim, Set 2 buc, Negru
 MS-107085006023;2;170.9;Carcasa PlayStation 5 Slim, Set 2 buc, Mov
 MS-109082006793;100;45.0;Membrana Conductiva Butoane Controller PS5 DualSense (Version 1) - 6793
 MS-109082006794;94;45.0;Membrana Conductiva Butoane Controller PS5 DualSense (Version 2) - 6794
@@ -15420,7 +15420,7 @@ MS-107182137577;9;118.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1115A / 1100 S
 MS-107182137578;27;134.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1215A / 1200 Series) - 7578
 MS-107183137168;2;299.9;Capace Carcasa (Faceplate) PlayStation 5 Slim, Disc Edition, Top & Bottom (Diablo Reaper Of Souls)
 MS-107183137169;20;283.9;Capace Carcasa (Faceplate) PlayStation 5 Slim, Disc Edition, Top & Bottom (Call of Duty: Black OPS Cold War Zombies)
-MS-107183138141;29;45.9;Cablu Flex / Placa PlayStation 5 (1000/1100/1200)
+MS-107183138141;28;45.9;Cablu Flex / Placa PlayStation 5 (1000/1100/1200)
 MS-107183138484;100;46.9;Joystick Analog 3D PlayStation 5, Magnetic
 MS-107183138485;81;45.0;Capace Joystick (Thumbstick) PlayStation 5, Mov
 MS-107183123838;51;125.9;Capace Carcasa (Faceplate) PlayStation 5, Space Robot
@@ -15459,10 +15459,10 @@ MS-107182128077;5;363.9;Capace Carcasa (Faceplate) PlayStation 5 Pro, Disc Editi
 MS-107182128078;19;307.9;Capace Carcasa (Faceplate) PlayStation 5 Slim, Disc Edition, Top & Bottom (Disc Edition) - 8078
 MS-107182128827;38;89.9;Butoane PlayStation 5, Set 16 buc
 MS-107182199459;100;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (Black, BDM-020)
-MS-107182199460;90;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (Black, BDM-030)
+MS-107182199460;89;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (Black, BDM-030)
 MS-107182199461;80;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (White, BDM-020)
 MS-107182199462;100;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (White, BDM-030)
-MS-107182200412;73;45.0;Cablu Flex / Placa PlayStation 5 Slim
+MS-107182200412;71;45.0;Cablu Flex / Placa PlayStation 5 Slim
 MS-107183200654;100;46.9;Joystick Analog 3D Controller PS5 DualSense
 MS-107182228076;2;393.9;Carcasa PlayStation 5 Slim, Disc Edition, Negru
 MS-107182228077;6;352.9;Carcasa PlayStation 5 Pro, Disc Edition, Negru (Disc Edition)
@@ -15490,7 +15490,7 @@ MS-109082005070;100;59.9;Port HDMI Xbox Series X
 MS-109082005073;100;60.9;Port HDMI Xbox Series S
 MS-109082005075;20;208.9;Sursa de Alimentare Xbox Series S
 MS-109082005076;10;114.9;Modul WiFi / Bluetooth Xbox Series S
-MS-109082005077;14;115.9;Modul WiFi / Bluetooth Xbox Series X
+MS-109082005077;13;115.9;Modul WiFi / Bluetooth Xbox Series X
 MS-109082005081;16;130.9;Ventilator Racire Xbox Series X
 MS-109082005080;10;131.9;Ventilator Racire Xbox Series S
 MS-109082005089;20;47.9;Capace Carcasa (Faceplate) Xbox Series X, Negru
@@ -15959,7 +15959,7 @@ MS-107082113941;0;101.9;Cablu Flex Blitz (Lanterna) iPhone 15 Plus, Compatibil P
 MS-107182113901;0;213.9;Baterie iPhone 14 Plus, Original Demontat Grad A (sanatate 99-100%)
 MS-107182199883;18;359.9;Baterie iPhone 17 Pro Max, Original Demontat Grad A (sanatate 99-100%) - Versiune EU
 MS-107183202054;0;179.9;Capac Spate Xiaomi POCO F2 Pro, Original, Alb
-MS-11000000304;2;178.9;Display Honor 60 / X7e Plus cu Rama, Original Reconditionat
+MS-11000000304;1;178.9;Display Honor 60 / X7e Plus cu Rama, Original Reconditionat
 MS-11000001236;4;887.9;Display Exterior (Cover Screen) Honor Magic V2 fara Rama, Original Reconditionat
 MS-11000001293;6;481.9;Display Honor Magic6 Pro fara Rama, Original Reconditionat
 MS-11000001294;6;412.9;Display Honor Magic7 Pro fara Rama, Original Reconditionat
@@ -16014,7 +16014,7 @@ MS-107082013491;0;269.9;Baterie Google Pixel 9 Pro Fold
 MS-107082082121;0;45.0;Placa Mufa Incarcare Huawei P40 Pro
 MS-107183201020;0;348.9;Display Asus ROG Phone 5 fara Rama, Original
 MS-11000000796;5;45.0;Cablu Flex Butoane Pornire si Volum Realme 8 4G, Compatibil Plus
-MS-11000000146;23;45.0;Adeziv Display Samsung Galaxy S24 Ultra, Original Service Pack
+MS-11000000146;18;45.0;Adeziv Display Samsung Galaxy S24 Ultra, Original Service Pack
 MS-107081017563;0;60.9;Sertar SIM iPhone 11, Galben
 MS-107081017564;0;60.9;Sertar SIM iPhone 11, Mov
 MS-107081017567;0;60.9;Sertar SIM iPhone 11 Pro / 11 Pro Max
