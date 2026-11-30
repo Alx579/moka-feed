@@ -3179,7 +3179,7 @@ MS-107082052204;2;157.9;Placa Mufa Incarcare Samsung Galaxy S20 Plus, Original S
 MS-107082052205;7;125.9;Placa Mufa Incarcare Samsung Galaxy S20, Original Service Pack - Versiune SUA (US)
 MS-107082052216;0;154.9;Placa Mufa Incarcare Samsung Galaxy S22 Plus, Original Service Pack - Versiune SUA (US)
 MS-107082052235;100;175.9;Baterie Samsung Galaxy S21 FE, Original Service Pack
-MS-107082052228;95;187.9;Baterie Samsung Galaxy S23 Plus, Original Service Pack
+MS-107082052228;94;187.9;Baterie Samsung Galaxy S23 Plus, Original Service Pack
 MS-107082052227;28;251.9;Baterie Samsung Galaxy S23, Original Service Pack
 MS-107082052226;0;215.9;Baterie Samsung Galaxy S22 Ultra EB-BS908ABY, Original Service Pack
 MS-107082052225;18;222.9;Baterie Samsung Galaxy S22 Plus EB-BS906ABY, Original Service Pack
@@ -7830,7 +7830,7 @@ MS-107082113351;31;368.9;Rama Mijloc Carcasa iPhone 16e / 17e, Original Demontat
 MS-107082113459;59;1918.9;Display iPhone 16 Pro, Original Service Pack
 MS-107082113474;100;45.0;Adeziv Display iPhone 13 (rezistent la apa)
 MS-107082113475;100;45.0;Adeziv Display iPhone 13 Pro (rezistent la apa)
-MS-107082113480;100;45.0;Adeziv Display iPhone 15 (rezistent la apa)
+MS-107082113480;98;45.0;Adeziv Display iPhone 15 (rezistent la apa)
 MS-107082113482;88;45.0;Adeziv Display iPhone 15 Pro Max (rezistent la apa)
 MS-107082113485;36;45.0;Adeziv Display iPhone 16 Pro (rezistent la apa)
 MS-107082113484;26;45.0;Adeziv Display iPhone 16 Plus (rezistent la apa)
@@ -9064,7 +9064,7 @@ MS-107182114065;3;179.9;Cablu Flex Mufa Incarcare USB-C iPhone 17, Premium, Lava
 MS-107182114066;5;308.9;Cablu Flex Mufa Incarcare USB-C iPhone 17 Pro Max, Premium, Albastru Inchis - Versiune SUA (US)
 MS-107182114067;7;308.9;Cablu Flex Mufa Incarcare USB-C iPhone 17 Pro Max, Premium, Portocaliu Cosmic - Versiune SUA (US)
 MS-107182114068;3;308.9;Cablu Flex Mufa Incarcare USB-C iPhone 17 Pro Max, Premium, Argintiu - Versiune SUA (US)
-MS-107182114069;24;63.9;Cablu Flex Senzor Proximitate iPhone 17
+MS-107182114069;22;63.9;Cablu Flex Senzor Proximitate iPhone 17
 MS-107182114070;22;507.9;Capac Spate (Sticla) iPhone 17 cu MagSafe, Original Demontat Grad A, Negru
 MS-107182114071;52;507.9;Capac Spate (Sticla) iPhone 17 cu MagSafe, Original Demontat Grad A, Lavanda
 MS-107182114072;32;507.9;Capac Spate (Sticla) iPhone 17 cu MagSafe, Original Demontat Grad A, Verde Salvie
@@ -15374,7 +15374,7 @@ MS-109082006779;27;379.9;Unitate Optica Blu-Ray PlayStation 5 (CFI-1215A / 1200 
 MS-109082006781;11;45.0;Ventilator Racire PlayStation 5
 MS-107082123188;3;300.9;Capace Carcasa (Faceplate) PlayStation 5, Top & Bottom (1000 / 1100 / 1200) - 3188
 MS-107082123198;17;260.9;Capace Carcasa (Faceplate) PlayStation 5, Top & Bottom (1000 / 1100 / 1200) - 3198
-MS-109082006786;41;90.9;Baterie PlayStation 5 (LIP1708)
+MS-109082006786;40;90.9;Baterie PlayStation 5 (LIP1708)
 MS-109082006788;94;45.0;Joystick Analog 3D PlayStation 5 - 6788
 MS-109082006790;100;45.0;Flex Microfon PlayStation 5, Set 2 buc, V2 / V3
 MS-109082006792;57;267.9;Sursa de Alimentare PlayStation 5 Slim
@@ -15488,7 +15488,7 @@ MS-109082005028;13;138.9;Laser Unitate Optica Xbox Series X (DG-6M1S / DG-6M2S /
 MS-109082005027;43;105.9;Laser Unitate Optica Xbox Series X (DG-6M1S / DG-6M2S / HOP-B150) - 5027
 MS-109082005070;100;59.9;Port HDMI Xbox Series X
 MS-109082005073;100;60.9;Port HDMI Xbox Series S
-MS-109082005075;16;208.9;Sursa de Alimentare Xbox Series S
+MS-109082005075;15;208.9;Sursa de Alimentare Xbox Series S
 MS-109082005076;9;114.9;Modul WiFi / Bluetooth Xbox Series S
 MS-109082005077;10;115.9;Modul WiFi / Bluetooth Xbox Series X
 MS-109082005081;13;130.9;Ventilator Racire Xbox Series X
