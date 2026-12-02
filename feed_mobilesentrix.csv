@@ -249,7 +249,7 @@ MS-107082022930;10;45.0;Cablu Flex Butoane Pornire si Volum Samsung Galaxy A51 4
 MS-107082022933;37;45.0;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy A51 4G
 MS-107082074044;13;112.9;Placa Mufa Incarcare Samsung Galaxy A71 4G cu Mufa Jack, Premium
 MS-107082074045;54;45.9;Cablu Flex Placa de Baza (Main Flex) Samsung Galaxy A71 4G
-MS-107082066626;12;116.9;Placa Mufa Incarcare Samsung Galaxy A70, Premium
+MS-107082066626;11;116.9;Placa Mufa Incarcare Samsung Galaxy A70, Premium
 MS-107082022939;6;45.0;Geam Camera Spate Samsung Galaxy A51 5G UW cu Rama
 MS-107082002413;6;357.9;Display Samsung Galaxy A30 cu Rama, Original Recondiționat
 MS-107082074322;5;45.0;Difuzor Sonerie (Buzzer) Samsung Galaxy A01 4G
@@ -4347,7 +4347,7 @@ MS-107082103543;1;129.9;Capac Spate Samsung Galaxy Z Fold 3 cu Geam Camera, Comp
 MS-107082103542;3;137.9;Capac Spate Samsung Galaxy Z Fold 3 cu Geam Camera, Compatibil Plus, Argintiu
 MS-107082102711;4;1175.9;Display Interior (Principal) Samsung Galaxy Z Flip 3 cu Rama, Original Recondiționat, Lavandă
 MS-107082102712;19;1175.9;Display Interior (Principal) Samsung Galaxy Z Flip 3 cu Rama, Original Recondiționat, Negru
-MS-107082014712;4;1162.9;Display Interior (Principal) Samsung Galaxy Z Flip 4 cu Rama, Original Recondiționat, Pink Gold
+MS-107082014712;3;1162.9;Display Interior (Principal) Samsung Galaxy Z Flip 4 cu Rama, Original Recondiționat, Pink Gold
 MS-107082014711;0;1162.9;Display Interior (Principal) Samsung Galaxy Z Flip 4 cu Rama, Original Recondiționat, Bora Purple
 MS-107082014710;6;1162.9;Display Interior (Principal) Samsung Galaxy Z Flip 4 cu Rama, Original Recondiționat, Grafit
 MS-107082014713;10;1162.9;Display Interior (Principal) Samsung Galaxy Z Flip 4 cu Rama, Original Recondiționat, Albastru
@@ -5825,7 +5825,7 @@ MS-107082089991;0;138.9;Carcasa Spate Completa iPhone SE (2020), Original Demont
 MS-107082089993;17;171.9;Carcasa Spate Completa iPhone SE (2020), Original Demontat Grad B, Alb
 MS-107082089996;36;150.9;Carcasa Spate Completa iPhone SE (2020), Original Demontat Grad C, Alb
 MS-107082089952;23;250.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad A, Rosu - Versiune SUA (US)
-MS-107082089955;58;211.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad B, Negru - Versiune SUA (US)
+MS-107082089955;57;211.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad B, Negru - Versiune SUA (US)
 MS-107082089958;12;211.9;Carcasa Spate Completa iPhone 12, Original Demontat Grad B, Verde - Versiune SUA (US)
 MS-107082089971;9;316.9;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad B, Auriu - Versiune SUA (US)
 MS-107082089974;0;265.89;Carcasa Spate Completa iPhone 12 Pro, Original Demontat Grad C, Argintiu - Versiune SUA (US)
@@ -6291,7 +6291,7 @@ MS-107082128633;87;119.9;Antena NFC si Incarcare Wireless iPhone 14 Pro
 MS-107082128635;43;185.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Premium, Negru Spatial
 MS-107082129126;39;98.9;Difuzor Casca Apel iPhone 14
 MS-107082128634;17;185.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Premium, Argintiu
-MS-107082128740;57;103.9;Cablu Flex Blitz (Lanterna) iPhone 14 Pro Max
+MS-107082128740;55;103.9;Cablu Flex Blitz (Lanterna) iPhone 14 Pro Max
 MS-107082128742;95;111.9;Antena NFC si Incarcare Wireless iPhone 14 Pro Max
 MS-107082129125;86;114.9;Cablu Flex Mufa Incarcare Lightning iPhone 14, Premium, Negru (Midnight)
 MS-107082128631;39;103.9;Cablu Flex Blitz (Lanterna) iPhone 14 Pro
@@ -7171,10 +7171,10 @@ MS-107082092854;81;174.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro, Orig
 MS-107082092855;11;174.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro, Original Demontat, Argintiu
 MS-107082092856;9;174.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro, Original Demontat, Auriu
 MS-107082092857;23;174.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro, Original Demontat, Mov Inchis
-MS-107082092858;54;206.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Original Demontat, Negru Spatial
+MS-107082092858;53;206.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Original Demontat, Negru Spatial
 MS-107082092859;26;206.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Original Demontat, Argintiu
 MS-107082092860;32;206.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Original Demontat, Auriu
-MS-107082092861;56;206.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Original Demontat, Mov Inchis
+MS-107082092861;55;206.9;Cablu Flex Mufa Incarcare Lightning iPhone 14 Pro Max, Original Demontat, Mov Inchis
 MS-107082128618;0;236.9;Display iPhone 14 Pro Max, LCD Incell
 MS-107082022434;59;166.9;Camera Spate iPhone 14, Compatibil Plus
 MS-107082022430;36;144.9;Cablu Flex Mufa Incarcare Lightning iPhone 12 Pro Max, Original Demontat, Argintiu
@@ -7284,7 +7284,7 @@ MS-107082130317;41;1881.9;Display iPhone 15 Pro, Original Service Pack
 MS-107082142787;7;117.9;Cablu Flex Mufa Incarcare USB-C iPhone 15 Plus, Compatibil Plus, Verde
 MS-107082100120;5;173.9;Capac Spate (Sticla) iPhone 14 Plus cu MagSafe, Original Demontat Grad B, Rosu
 MS-107082142785;10;117.9;Cablu Flex Mufa Incarcare USB-C iPhone 15 Plus, Compatibil Plus, Negru
-MS-107082192880;65;244.9;Capac Spate (Sticla) iPhone 15 cu MagSafe, Original Demontat Grad B, Negru
+MS-107082192880;64;244.9;Capac Spate (Sticla) iPhone 15 cu MagSafe, Original Demontat Grad B, Negru
 MS-107082142789;6;117.9;Cablu Flex Mufa Incarcare USB-C iPhone 15 Plus, Compatibil Plus, Roz
 MS-107082142786;7;117.9;Cablu Flex Mufa Incarcare USB-C iPhone 15 Plus, Compatibil Plus, Albastru
 MS-107082142788;5;117.9;Cablu Flex Mufa Incarcare USB-C iPhone 15 Plus, Compatibil Plus, Galben
@@ -7648,7 +7648,7 @@ MS-107183123825;100;412.9;Capac Spate (Sticla) iPhone 15 Pro Max cu MagSafe, Ori
 MS-107183123826;83;394.9;Capac Spate (Sticla) iPhone 15 Pro Max cu MagSafe, Original Demontat Grad B, Titan Alb
 MS-107183123827;23;104.9;Cablu Flex Butoane Pornire / Volum iPhone 16
 MS-107183123828;28;111.9;Cablu Flex Butoane Pornire / Volum iPhone 16 Pro
-MS-107183123829;23;99.9;Cablu Flex Butoane Pornire / Volum iPhone 16
+MS-107183123829;22;99.9;Cablu Flex Butoane Pornire / Volum iPhone 16
 MS-107183123830;18;106.9;Cablu Flex Butoane Pornire / Volum iPhone 16 Pro
 MS-107183123852;0;481.9;Carcasa Spate Completa iPhone 15 Pro Max, Original Demontat Grad A, Titan Alb - Versiune SUA (US)
 MS-107183123857;6;343.9;Rama Mijloc Carcasa iPhone 16, Original Demontat Grad A, Negru - Versiune SUA (US)
@@ -9663,7 +9663,7 @@ MS-107082360221;9;99.9;Microfon iPhone Air
 MS-107082360240;3;45.0;Cablu Flex Antena 5G iPhone 17 Pro
 MS-107082360241;3;45.0;Cablu Flex Antena 5G iPhone 17 Pro Max
 MS-107082360250;31;181.9;Camera Spate iPhone 11 Pro / 11 Pro Max, Original Demontat
-MS-107082360251;63;183.9;Camera Spate iPhone 12 Mini, Original Demontat
+MS-107082360251;62;183.9;Camera Spate iPhone 12 Mini, Original Demontat
 MS-107082360252;37;415.9;Camera Spate iPhone 12 Pro, Original Demontat
 MS-107082360253;19;389.9;Camera Spate iPhone 12 Pro Max, Original Demontat
 MS-107082360254;39;463.9;Camera Spate iPhone 13 Pro / 13 Pro Max, Original Demontat
@@ -15092,7 +15092,7 @@ MS-107282226872;0;846.9;Carcasa Spate Completa iPhone 14 Pro Max cu Mufa Incarca
 MS-107082115688;4;265.9;Rama Mijloc Carcasa iPhone 15, Original Demontat Grad B, Galben - Versiune EU
 MS-107182113521;0;427.9;Baterie iPhone 17 Pro, Original Apple - Versiune SUA (US)
 MS-107182113878;0;154.9;Baterie iPhone 12 / 12 Pro, Original Demontat Grad B (sanatate 95-98%)
-MS-107182113879;92;114.9;Baterie iPhone 12 / 12 Pro, Original Demontat Grad C (sanatate 90-94%)
+MS-107182113879;91;114.9;Baterie iPhone 12 / 12 Pro, Original Demontat Grad C (sanatate 90-94%)
 MS-107182113932;100;264.9;Baterie iPhone 16 Pro Max, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113887;100;159.9;Baterie iPhone 13, Original Demontat Grad B (sanatate 95-98%)
 MS-107182113888;100;136.9;Baterie iPhone 13, Original Demontat Grad C (sanatate 90-94%)
@@ -15462,7 +15462,7 @@ MS-107182199459;93;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set
 MS-107182199460;85;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (Black, BDM-030)
 MS-107182199461;77;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (White, BDM-020)
 MS-107182199462;100;45.0;Butoane Trigger / Shoulder Controller PS5 DualSense, Set 8 buc (White, BDM-030)
-MS-107182200412;59;45.0;Cablu Flex / Placa PlayStation 5 Slim
+MS-107182200412;56;45.0;Cablu Flex / Placa PlayStation 5 Slim
 MS-107183200654;100;46.9;Joystick Analog 3D Controller PS5 DualSense
 MS-107182228076;2;394.9;Carcasa PlayStation 5 Slim, Disc Edition, Negru
 MS-107182228077;5;353.9;Carcasa PlayStation 5 Pro, Disc Edition, Negru (Disc Edition)
